@@ -1,0 +1,332 @@
+[
+  {
+    "id": "RC01",
+    "title_en": "Payment charged but no order created",
+    "language_learned": "English",
+    "decisive_en": [
+      "charged but no order",
+      "charged once but no order",
+      "payment taken but no order",
+      "paid but no order",
+      "no order confirmation"
+    ],
+    "decisive_es": [
+      "cobrado pero sin pedido",
+      "pero sin pedido",
+      "cobrado una vez pero sin pedido",
+      "pago realizado pero sin pedido",
+      "sin confirmación de pedido"
+    ],
+    "steps": [
+      "Verify the payment capture in billing (capture id, amount, card last 4).",
+      "Check the order service for an orphan payment with no order_id and create the order safely if the capture is valid.",
+      "If no order can be created, refund to original payment method within 3-5 business days.",
+      "Confirm to the customer with the new order number or the refund reference."
+    ],
+    "key_phrases": [
+      "orphan payment",
+      "refund to original payment method"
+    ],
+    "memory_text": "RESOLVED FIX RC01 | Payment charged but no order created | Learned from: English ticket | Steps: 1) Verify the payment capture in billing (capture id, amount, card last 4). 2) Check the order service for an orphan payment with no order_id and create the order safely if the capture is valid. 3) If no order can be created, refund to original payment method within 3-5 business days. 4) Confirm to the customer with the new order number or the refund reference. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC02",
+    "title_en": "Double charge for the same order",
+    "language_learned": "English",
+    "decisive_en": [
+      "charged twice for the same order",
+      "double charge",
+      "charged two times",
+      "duplicate charge for one order"
+    ],
+    "decisive_es": [
+      "cobrado dos veces por el mismo pedido",
+      "cargo duplicado",
+      "me cobraron dos veces"
+    ],
+    "steps": [
+      "Verify that both captures share the same order_id and amount.",
+      "Void or refund the duplicate capture so only one charge remains.",
+      "Refund the second charge to the original payment method and send both references.",
+      "Confirm to the customer that the duplicate capture has been removed."
+    ],
+    "key_phrases": [
+      "duplicate capture",
+      "refund the second charge"
+    ],
+    "memory_text": "RESOLVED FIX RC02 | Double charge for the same order | Learned from: English ticket | Steps: 1) Verify that both captures share the same order_id and amount. 2) Void or refund the duplicate capture so only one charge remains. 3) Refund the second charge to the original payment method and send both references. 4) Confirm to the customer that the duplicate capture has been removed. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC03",
+    "title_en": "Refund received less than expected",
+    "language_learned": "English",
+    "decisive_en": [
+      "refund was less than expected",
+      "partial refund",
+      "refund amount is wrong",
+      "got less money back"
+    ],
+    "decisive_es": [
+      "reembolso menor de lo esperado",
+      "reembolso parcial",
+      "me devolvieron menos dinero"
+    ],
+    "steps": [
+      "Reconcile the paid total against the refunded total for the order.",
+      "Check whether the order was paid with a second payment or a partial capture.",
+      "Top up the difference to the original payment method and send the breakdown.",
+      "Confirm the final refunded total matches the paid total."
+    ],
+    "key_phrases": [
+      "top up the difference",
+      "reconcile the paid total"
+    ],
+    "memory_text": "RESOLVED FIX RC03 | Refund received less than expected | Learned from: English ticket | Steps: 1) Reconcile the paid total against the refunded total for the order. 2) Check whether the order was paid with a second payment or a partial capture. 3) Top up the difference to the original payment method and send the breakdown. 4) Confirm the final refunded total matches the paid total. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC04",
+    "title_en": "Refund not received after 14 days",
+    "language_learned": "English",
+    "decisive_en": [
+      "refund not received after 14 days",
+      "still no refund after two weeks",
+      "refund missing after 14 days",
+      "no refund after 14 days"
+    ],
+    "decisive_es": [
+      "reembolso no recibido después de 14 días",
+      "aún sin reembolso después de dos semanas",
+      "sin reembolso después de 14 días"
+    ],
+    "steps": [
+      "Check the refund status and its acquirer reference number (ARN).",
+      "If the bank rejected the refund, reissue it to the original payment method.",
+      "Send the customer the refund reference and the new expected date.",
+      "Confirm arrival within 3-5 business days of the reissue."
+    ],
+    "key_phrases": [
+      "refund reference",
+      "reissue"
+    ],
+    "memory_text": "RESOLVED FIX RC04 | Refund not received after 14 days | Learned from: English ticket | Steps: 1) Check the refund status and its acquirer reference number (ARN). 2) If the bank rejected the refund, reissue it to the original payment method. 3) Send the customer the refund reference and the new expected date. 4) Confirm arrival within 3-5 business days of the reissue. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC05",
+    "title_en": "Delivery late with tracking stuck",
+    "language_learned": "English",
+    "decisive_en": [
+      "delivery is late and tracking is stuck",
+      "tracking has not moved",
+      "tracking stuck",
+      "parcel stuck in transit"
+    ],
+    "decisive_es": [
+      "entrega retrasada y el rastreo está detenido",
+      "rastreo detenido",
+      "el seguimiento no se ha movido"
+    ],
+    "steps": [
+      "Check the carrier scan history for the gap where tracking stopped.",
+      "Open a carrier trace with the carrier depot.",
+      "Give the customer a revised delivery date based on the trace.",
+      "If the parcel is more than 7 days late, offer a reshipment or a refund."
+    ],
+    "key_phrases": [
+      "carrier trace",
+      "revised delivery date"
+    ],
+    "memory_text": "RESOLVED FIX RC05 | Delivery late with tracking stuck | Learned from: English ticket | Steps: 1) Check the carrier scan history for the gap where tracking stopped. 2) Open a carrier trace with the carrier depot. 3) Give the customer a revised delivery date based on the trace. 4) If the parcel is more than 7 days late, offer a reshipment or a refund. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC06",
+    "title_en": "Wrong address after dispatch",
+    "language_learned": "English",
+    "decisive_en": [
+      "wrong address after dispatch",
+      "address changed after shipment",
+      "carrier holding",
+      "wrong address"
+    ],
+    "decisive_es": [
+      "dirección incorrecta después del envío",
+      "dirección es incorrecta",
+      "dirección equivocada después del envío",
+      "transportista reteniendo"
+    ],
+    "steps": [
+      "Contact the carrier before the delivery attempt to amend the address on the label.",
+      "If the carrier cannot amend it, ask them to hold and return the parcel to us.",
+      "Reship to the correct address at no cost to the customer once the return is scanned.",
+      "Confirm the new address and the reshipment reference to the customer."
+    ],
+    "key_phrases": [
+      "amend the address",
+      "reship to the correct address"
+    ],
+    "memory_text": "RESOLVED FIX RC06 | Wrong address after dispatch | Learned from: English ticket | Steps: 1) Contact the carrier before the delivery attempt to amend the address on the label. 2) If the carrier cannot amend it, ask them to hold and return the parcel to us. 3) Reship to the correct address at no cost to the customer once the return is scanned. 4) Confirm the new address and the reshipment reference to the customer. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC07",
+    "title_en": "Item damaged on arrival",
+    "language_learned": "English",
+    "decisive_en": [
+      "item arrived damaged",
+      "arrived damaged",
+      "product broken on arrival",
+      "damaged on arrival"
+    ],
+    "decisive_es": [
+      "llegó dañado",
+      "producto roto al llegar",
+      "dañado al llegar"
+    ],
+    "steps": [
+      "Ask the customer for a photo of the damaged item and packaging.",
+      "Create a replacement shipment immediately for a damaged item.",
+      "Send a prepaid return label for the damaged item, or collect it on delivery day.",
+      "Refund any shipping charged for the unusable item."
+    ],
+    "key_phrases": [
+      "replacement shipment",
+      "prepaid return label"
+    ],
+    "memory_text": "RESOLVED FIX RC07 | Item damaged on arrival | Learned from: English ticket | Steps: 1) Ask the customer for a photo of the damaged item and packaging. 2) Create a replacement shipment immediately for a damaged item. 3) Send a prepaid return label for the damaged item, or collect it on delivery day. 4) Refund any shipping charged for the unusable item. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC08",
+    "title_en": "Valid promo code rejected at checkout",
+    "language_learned": "English",
+    "decisive_en": [
+      "valid promo code rejected",
+      "promo code rejected",
+      "promo code not accepted",
+      "coupon rejected at checkout"
+    ],
+    "decisive_es": [
+      "código promocional válido rechazado",
+      "cupón rechazado",
+      "código promocional no aceptado"
+    ],
+    "steps": [
+      "Validate the promo code terms, expiry and basket eligibility in the promo service.",
+      "Manually apply the discount to the customer's basket or issue a credit code.",
+      "Confirm the corrected total with the customer before any payment is taken.",
+      "Refund the difference if the customer already paid full price."
+    ],
+    "key_phrases": [
+      "manually apply the discount",
+      "credit code"
+    ],
+    "memory_text": "RESOLVED FIX RC08 | Valid promo code rejected at checkout | Learned from: English ticket | Steps: 1) Validate the promo code terms, expiry and basket eligibility in the promo service. 2) Manually apply the discount to the customer's basket or issue a credit code. 3) Confirm the corrected total with the customer before any payment is taken. 4) Refund the difference if the customer already paid full price. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC09",
+    "title_en": "Login OTP code not arriving",
+    "language_learned": "English",
+    "decisive_en": [
+      "otp not arriving",
+      "otp never arrives",
+      "verification code not received",
+      "login code not arriving",
+      "code not arriving"
+    ],
+    "decisive_es": [
+      "código otp no llega",
+      "el otp no llega",
+      "código de verificación no llega",
+      "código de inicio de sesión no llega"
+    ],
+    "steps": [
+      "Check the message delivery logs for the OTP send attempt.",
+      "Check rate limits and ask the customer to check spam or blocked senders.",
+      "Resend the code via an alternate channel (email instead of SMS, or vice versa).",
+      "Offer an authenticator backup after a successful identity check."
+    ],
+    "key_phrases": [
+      "delivery logs",
+      "alternate channel"
+    ],
+    "memory_text": "RESOLVED FIX RC09 | Login OTP code not arriving | Learned from: English ticket | Steps: 1) Check the message delivery logs for the OTP send attempt. 2) Check rate limits and ask the customer to check spam or blocked senders. 3) Resend the code via an alternate channel (email instead of SMS, or vice versa). 4) Offer an authenticator backup after a successful identity check. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC10",
+    "title_en": "Subscription cancelled but still charged",
+    "language_learned": "English",
+    "decisive_en": [
+      "cancelled subscription still charged",
+      "charged after cancellation",
+      "subscription cancelled but charged"
+    ],
+    "decisive_es": [
+      "suscripción cancelada pero cobraron",
+      "cobro después de cancelar",
+      "cancelé pero me cobraron"
+    ],
+    "steps": [
+      "Verify the cancellation timestamp against the charge date in billing.",
+      "Stop the recurring mandate immediately so no further charges occur.",
+      "Refund the post-cancellation charge in full to the original payment method.",
+      "Send the cancellation confirmation and the refund reference."
+    ],
+    "key_phrases": [
+      "stop the recurring",
+      "refund the post-cancellation charge"
+    ],
+    "memory_text": "RESOLVED FIX RC10 | Subscription cancelled but still charged | Learned from: English ticket | Steps: 1) Verify the cancellation timestamp against the charge date in billing. 2) Stop the recurring mandate immediately so no further charges occur. 3) Refund the post-cancellation charge in full to the original payment method. 4) Send the cancellation confirmation and the refund reference. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC11",
+    "title_en": "Wrong size shipped",
+    "language_learned": "English",
+    "decisive_en": [
+      "wrong size shipped",
+      "sent the wrong size",
+      "wrong size was sent",
+      "size does not match"
+    ],
+    "decisive_es": [
+      "talla equivocada enviada",
+      "me enviaron otra talla",
+      "talla incorrecta"
+    ],
+    "steps": [
+      "Confirm the ordered size versus the shipped size from the pick record.",
+      "Create an exchange for the correct size with priority shipping.",
+      "Send a prepaid return label for the wrong-size item.",
+      "Confirm the exchange reference to the customer."
+    ],
+    "key_phrases": [
+      "prepaid return label",
+      "correct size"
+    ],
+    "memory_text": "RESOLVED FIX RC11 | Wrong size shipped | Learned from: English ticket | Steps: 1) Confirm the ordered size versus the shipped size from the pick record. 2) Create an exchange for the correct size with priority shipping. 3) Send a prepaid return label for the wrong-size item. 4) Confirm the exchange reference to the customer. | Approved by a human reviewer before promotion."
+  },
+  {
+    "id": "RC12",
+    "title_en": "Business invoice missing VAT details",
+    "language_learned": "English",
+    "decisive_en": [
+      "invoice missing vat",
+      "missing vat",
+      "no vat number on invoice",
+      "invoice incorrect vat"
+    ],
+    "decisive_es": [
+      "factura sin vat",
+      "sin número de vat",
+      "factura sin iva",
+      "iva no aparece en la factura"
+    ],
+    "steps": [
+      "Verify the business VAT ID and billing details on the account.",
+      "Reissue a corrected invoice showing the VAT breakdown for each line.",
+      "Send the corrected invoice PDF to the customer and their accountant.",
+      "Update the billing profile so future invoices are correct by default."
+    ],
+    "key_phrases": [
+      "corrected invoice",
+      "vat breakdown"
+    ],
+    "memory_text": "RESOLVED FIX RC12 | Business invoice missing VAT details | Learned from: English ticket | Steps: 1) Verify the business VAT ID and billing details on the account. 2) Reissue a corrected invoice showing the VAT breakdown for each line. 3) Send the corrected invoice PDF to the customer and their accountant. 4) Update the billing profile so future invoices are correct by default. | Approved by a human reviewer before promotion."
+  }
+]

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oncesolved"
+version = "0.1.0"
+description = "OnceSolved — a global support agent that never solves the same problem twice (ContextCon Challenge 2)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+oncesolved = "oncesolved.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["oncesolved*"]

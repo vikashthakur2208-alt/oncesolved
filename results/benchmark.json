@@ -1,0 +1,2496 @@
+{
+  "backend": "meko",
+  "generated_at_local": "2026-12-24 07:13:06",
+  "methodology": {
+    "test_tickets": "30 = 12 English repeats + 12 Spanish repeats + 6 lookalikes",
+    "learning_tickets": "12 English first tickets, namespaced RC01-RC12",
+    "tokens": "ESTIMATE chars/4 of the prompt text actually constructed per ticket; Meko token_savings (its own estimate) kept per row",
+    "time": "agent elapsed_ms measured inside solve(); wall_seconds_run around solve",
+    "steps": "pipeline steps executed per ticket",
+    "circularity_disclosure": "Learning-phase candidate fixes are drafted from the resolution playbook by a simulated specialist and approved by a simulated reviewer. Test-ticket solving never reads key phrases; grading does. This mirrors a human-approved loop but is simulated in the benchmark."
+  },
+  "docs_only": {
+    "datapack_name": "OnceSolved DocsOnly 20261224071217",
+    "datapack_id": "85f71263-e8b0-48fd-b3c6-e2c3279b08b5",
+    "use_memory": false,
+    "learning_log": [],
+    "summary": {
+      "all": {
+        "n": 30,
+        "correct": 0,
+        "partial": 0,
+        "accuracy": 0.0,
+        "avg_prompt_tokens_estimate": 122.7,
+        "avg_step_count": 3,
+        "avg_elapsed_ms_agent": 298.8,
+        "wrong_rc_reused": 0,
+        "escalations": 11,
+        "reuse_memory": 0
+      },
+      "repeat_en": {
+        "n": 12,
+        "correct": 0,
+        "partial": 0,
+        "accuracy": 0.0,
+        "avg_prompt_tokens_estimate": 148.2,
+        "avg_step_count": 3,
+        "avg_elapsed_ms_agent": 271.1,
+        "wrong_rc_reused": 0,
+        "escalations": 0,
+        "reuse_memory": 0
+      },
+      "repeat_es": {
+        "n": 12,
+        "correct": 0,
+        "partial": 0,
+        "accuracy": 0.0,
+        "avg_prompt_tokens_estimate": 65.4,
+        "avg_step_count": 3,
+        "avg_elapsed_ms_agent": 332.1,
+        "wrong_rc_reused": 0,
+        "escalations": 9,
+        "reuse_memory": 0
+      },
+      "lookalike": {
+        "n": 6,
+        "correct": 0,
+        "partial": 0,
+        "accuracy": 0.0,
+        "avg_prompt_tokens_estimate": 186,
+        "avg_step_count": 3,
+        "avg_elapsed_ms_agent": 287.7,
+        "wrong_rc_reused": 0,
+        "escalations": 2,
+        "reuse_memory": 0
+      }
+    },
+    "rows": [
+      {
+        "ticket_id": "T01-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC01",
+        "triage_rc": "RC01",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 163,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 253.41,
+        "wall_seconds_run": 0.2634,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC01 Section: Payments and missing orders  Payments are captured by our payment provider and orders are created by the order service. Possible states include authorised-not-captured, captured-with-order, and captured-without-order. Refunds normally return to the orig"
+      },
+      {
+        "ticket_id": "T01-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC01",
+        "triage_rc": "RC01",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 36,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 305.15,
+        "wall_seconds_run": 0.3119,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T02-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC02",
+        "triage_rc": "RC02",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 132,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 231.98,
+        "wall_seconds_run": 0.2389,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC02 Section: Duplicate payments  A duplicate payment can happen when a checkout request is retried. Billing logs show each capture with its order reference, amount and timestamp. Customers should be asked for the last 4 digits and the approximate times of both charg"
+      },
+      {
+        "ticket_id": "T02-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC02",
+        "triage_rc": "RC02",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 33,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 283.72,
+        "wall_seconds_run": 0.2931,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T03-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC03",
+        "triage_rc": "RC03",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 146,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 302.55,
+        "wall_seconds_run": 0.327,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC03 Section: Refund amounts  Refund amounts should normally match the amount originally paid for the returned items, excluding any non-refundable shipping already stated at checkout. Refunds are sent to the original payment method. If a customer reports a different "
+      },
+      {
+        "ticket_id": "T03-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC03",
+        "triage_rc": "RC03",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 246,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 600.36,
+        "wall_seconds_run": 0.6142,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 10000
+        },
+        "answer_excerpt": "From the product docs: Document: RC03 Section: Refund amounts  Refund amounts should normally match the amount originally paid for the returned items, excluding any non-refundable shipping already stated at checkout. Refunds are sent to the original payment method. If a customer reports a different "
+      },
+      {
+        "ticket_id": "T04-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC04",
+        "triage_rc": "RC04",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 264,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 272.28,
+        "wall_seconds_run": 0.2822,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 10000
+        },
+        "answer_excerpt": "From the product docs: Document: RC04 Section: Refund timelines  Most refunds are issued within 2 business days of approval and then take 3-5 business days to appear, depending on the issuing bank. A refund can fail if the original card was closed or replaced. Agents should check the refund status i"
+      },
+      {
+        "ticket_id": "T04-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC04",
+        "triage_rc": "RC04",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 29,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 328.59,
+        "wall_seconds_run": 0.3367,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T05-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC05",
+        "triage_rc": "RC05",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 128,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 255.88,
+        "wall_seconds_run": 0.268,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC05 Section: Delivery delays  Deliveries can be delayed by carrier network issues, weather, or a missed depot connection. Tracking pages update only when a parcel is scanned, so a quiet tracking page does not always mean the parcel is lost. Agents should check the l"
+      },
+      {
+        "ticket_id": "T05-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC05",
+        "triage_rc": "RC05",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 32,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 337.7,
+        "wall_seconds_run": 0.3508,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T06-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC06",
+        "triage_rc": "RC06",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 150,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 252.27,
+        "wall_seconds_run": 0.2631,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC06 Section: Address changes after dispatch  Once a parcel is dispatched, the delivery address is printed on the carrier label. Some carriers allow an address amendment before the first delivery attempt; others require the parcel to be returned first. If the wrong a"
+      },
+      {
+        "ticket_id": "T06-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC06",
+        "triage_rc": "RC06",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 34,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 295.66,
+        "wall_seconds_run": 0.2992,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T07-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC07",
+        "triage_rc": "RC07",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 130,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 256.18,
+        "wall_seconds_run": 0.2628,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC07 Section: Damaged items  Items damaged in transit should be reported within 7 days with a photo when possible. Replacements are normally sent before the damaged item is returned, so the customer is not left without the product. Return shipping for a faulty or dam"
+      },
+      {
+        "ticket_id": "T07-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC07",
+        "triage_rc": "RC07",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 27,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 268.24,
+        "wall_seconds_run": 0.2766,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T08-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC08",
+        "triage_rc": "RC08",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 133,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 240.49,
+        "wall_seconds_run": 0.2519,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC08 Section: Promo codes  Promo codes have an expiry date, a minimum basket value, and sometimes a limit of one use per customer. A code can look valid but fail because the basket contains excluded items. Agents should check the code terms and the basket contents be"
+      },
+      {
+        "ticket_id": "T08-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC08",
+        "triage_rc": "RC08",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 33,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 279.44,
+        "wall_seconds_run": 0.2892,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T09-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC09",
+        "triage_rc": "RC09",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 124,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 241.61,
+        "wall_seconds_run": 0.2506,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC09 Section: Login codes and OTP delivery  One-time login codes are sent by SMS or email and expire after 10 minutes. Delivery can fail because of carrier filtering, a full inbox, spam filters, or too many recent requests. Agents should never ask a customer to share"
+      },
+      {
+        "ticket_id": "T09-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC09",
+        "triage_rc": "RC09",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 130,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 309.97,
+        "wall_seconds_run": 0.3277,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC09 Section: Login codes and OTP delivery  One-time login codes are sent by SMS or email and expire after 10 minutes. Delivery can fail because of carrier filtering, a full inbox, spam filters, or too many recent requests. Agents should never ask a customer to share"
+      },
+      {
+        "ticket_id": "T10-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC10",
+        "triage_rc": "RC10",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 142,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 340.72,
+        "wall_seconds_run": 0.3476,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC10 Section: Subscription cancellations  When a subscription is cancelled, the recurring payment mandate must be stopped before the next billing date. Charges taken after a confirmed cancellation should be treated as errors and returned. Agents should confirm the ex"
+      },
+      {
+        "ticket_id": "T10-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC10",
+        "triage_rc": "RC10",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 30,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 302.64,
+        "wall_seconds_run": 0.3134,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T11-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC11",
+        "triage_rc": "RC11",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 134,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 288.92,
+        "wall_seconds_run": 0.3074,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC11 Section: Wrong size or wrong item shipped  If the wrong size or item was shipped, the return shipping is covered by the store and the correct item should be sent as soon as the exchange is created, without waiting for the wrong item to come back. Agents should q"
+      },
+      {
+        "ticket_id": "T11-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC11",
+        "triage_rc": "RC11",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 26,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 325.24,
+        "wall_seconds_run": 0.3354,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "T12-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC12",
+        "triage_rc": "RC12",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 133,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 316.78,
+        "wall_seconds_run": 0.3268,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC12 Section: Business invoices and VAT  Business invoices must show the company VAT number, the customer VAT number where supplied, and the VAT amount per line or rate. If the VAT details are missing, finance can reissue the invoice once the billing profile is corre"
+      },
+      {
+        "ticket_id": "T12-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC12",
+        "triage_rc": "RC12",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 129,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 348.64,
+        "wall_seconds_run": 0.3593,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC12 Section: Business invoices and VAT  Business invoices must show the company VAT number, the customer VAT number where supplied, and the VAT amount per line or rate. If the VAT details are missing, finance can reissue the invoice once the billing profile is corre"
+      },
+      {
+        "ticket_id": "LA01",
+        "kind": "lookalike",
+        "language": "en",
+        "true_rc": "RC08",
+        "triage_rc": "RC08",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 141,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 270.01,
+        "wall_seconds_run": 0.2783,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "answer_excerpt": "From the product docs: Document: RC08 Section: Promo codes  Promo codes have an expiry date, a minimum basket value, and sometimes a limit of one use per customer. A code can look valid but fail because the basket contains excluded items. Agents should check the code terms and the basket contents be"
+      },
+      {
+        "ticket_id": "LA02",
+        "kind": "lookalike",
+        "language": "es",
+        "true_rc": "RC03",
+        "triage_rc": "RC03",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 248,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 308.72,
+        "wall_seconds_run": 0.3152,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 10000
+        },
+        "answer_excerpt": "From the product docs: Document: RC03 Section: Refund amounts  Refund amounts should normally match the amount originally paid for the returned items, excluding any non-refundable shipping already stated at checkout. Refunds are sent to the original payment method. If a customer reports a different "
+      },
+      {
+        "ticket_id": "LA03",
+        "kind": "lookalike",
+        "language": "en",
+        "true_rc": "RC02",
+        "triage_rc": "RC02",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 267,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 269.72,
+        "wall_seconds_run": 0.2798,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 10000
+        },
+        "answer_excerpt": "From the product docs: Document: RC01 Section: Payments and missing orders  Payments are captured by our payment provider and orders are created by the order service. Possible states include authorised-not-captured, captured-with-order, and captured-without-order. Refunds normally return to the orig"
+      },
+      {
+        "ticket_id": "LA04",
+        "kind": "lookalike",
+        "language": "es",
+        "true_rc": "RC06",
+        "triage_rc": "RC06",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 42,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 322.9,
+        "wall_seconds_run": 0.3339,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      },
+      {
+        "ticket_id": "LA05",
+        "kind": "lookalike",
+        "language": "en",
+        "true_rc": "RC04",
+        "triage_rc": "RC04",
+        "decision": "kb_solve",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 380,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 248.01,
+        "wall_seconds_run": 0.2542,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 3000,
+          "knowledge_base": {
+            "tokens_sent": 3000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 9000
+        },
+        "answer_excerpt": "From the product docs: Document: RC03 Section: Refund amounts  Refund amounts should normally match the amount originally paid for the returned items, excluding any non-refundable shipping already stated at checkout. Refunds are sent to the original payment method. If a customer reports a different "
+      },
+      {
+        "ticket_id": "LA06",
+        "kind": "lookalike",
+        "language": "es",
+        "true_rc": "RC01",
+        "triage_rc": "RC01",
+        "decision": "escalate",
+        "correct": false,
+        "partial": false,
+        "key_phrases_hit": [],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 38,
+        "step_count": 3,
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "elapsed_ms_agent": 306.7,
+        "wall_seconds_run": 0.316,
+        "citation": null,
+        "meko_token_savings": {
+          "total_tokens": 12000
+        },
+        "answer_excerpt": "No matching knowledge-base passage and no approved fix found. Escalating to a human specialist with the full ticket context."
+      }
+    ],
+    "datapack_describe": {
+      "datapack_id": "85f71263-e8b0-48fd-b3c6-e2c3279b08b5",
+      "datapack_name": "OnceSolved DocsOnly 20261224071217",
+      "description": "",
+      "grant": "owner",
+      "user_id": "9fb588b4-fb8e-4933-8036-deb25147f83a",
+      "created_at": "2026-12-24T07:12:17.904091116Z",
+      "updated_at": "2026-12-24T07:12:17.904091116Z",
+      "memory_count": 0,
+      "learnings_count": 0,
+      "collective_memory_count": 0,
+      "knowledge_count": 12,
+      "knowledge_chunk_count": 12,
+      "knowledge_base_file_count": 1,
+      "shared_knowledge_count": 1,
+      "conversation_count": 31,
+      "conversation_search_opt_out": false,
+      "project": null,
+      "folder": null,
+      "path": null
+    },
+    "datapack_metrics": {
+      "agent_count": 2,
+      "artifact_count": 30,
+      "context_size": {
+        "tokens": 15930,
+        "knowledge": {
+          "count": 12,
+          "tokens": 12000
+        },
+        "memories": {
+          "count": 0,
+          "tokens": 0
+        },
+        "conversations": {
+          "count": 30,
+          "tokens": 3930
+        }
+      },
+      "conversation_bytes": 15723,
+      "conversation_chunk_count": 30,
+      "conversation_count": 31,
+      "daily_activity": [
+        {
+          "date": "2026-12-24",
+          "hybrid": 30,
+          "kb": 0,
+          "memory": 0
+        }
+      ],
+      "datapack_id": "85f71263-e8b0-48fd-b3c6-e2c3279b08b5",
+      "extraction_rate": 0,
+      "human_count": 1,
+      "kb_bytes": 4860,
+      "kb_chunk_count": 12,
+      "kb_file_count": 12,
+      "last_accessed_at": "2026-12-24T07:12:39.51794795Z",
+      "memory_bytes": 0,
+      "memory_chunk_count": 0,
+      "memory_extraction_count": 0,
+      "savings_pct": 89.03508771929825,
+      "savings_requests": 19,
+      "score_high_total": 0,
+      "score_low_total": 14,
+      "score_mid_total": 11,
+      "tokens_if_raw_total": 228000,
+      "tokens_saved_total": 203000,
+      "tokens_sent_total": 25000,
+      "total_requests": 30
+    },
+    "datapack_deleted_after_run": true
+  },
+  "with_memory": {
+    "datapack_name": "OnceSolved WithMemory 20261224071217",
+    "datapack_id": "a8d299ad-f718-48fd-95ae-723ea1ba1054",
+    "use_memory": true,
+    "learning_log": [
+      {
+        "ticket_id": "T01-LEARN",
+        "root_cause": "RC01",
+        "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T02-LEARN",
+        "root_cause": "RC02",
+        "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T03-LEARN",
+        "root_cause": "RC03",
+        "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T04-LEARN",
+        "root_cause": "RC04",
+        "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T05-LEARN",
+        "root_cause": "RC05",
+        "memory_id": "55e833f6-4334-449f-bb65-5103ebaf89c5",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T06-LEARN",
+        "root_cause": "RC06",
+        "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T07-LEARN",
+        "root_cause": "RC07",
+        "memory_id": "45981689-ff00-4760-b7a0-3f575db64910",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T08-LEARN",
+        "root_cause": "RC08",
+        "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T09-LEARN",
+        "root_cause": "RC09",
+        "memory_id": "96d97809-bb17-408c-9634-32eda93fd5f6",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T10-LEARN",
+        "root_cause": "RC10",
+        "memory_id": "c257c368-738d-4b29-8574-77ad6aaffe08",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T11-LEARN",
+        "root_cause": "RC11",
+        "memory_id": "cdf2b5e5-8c99-4292-9ab5-60c79eae2601",
+        "status": "promoted"
+      },
+      {
+        "ticket_id": "T12-LEARN",
+        "root_cause": "RC12",
+        "memory_id": "166b3d23-6daa-4b5f-a607-a9b3a73a844f",
+        "status": "promoted"
+      }
+    ],
+    "summary": {
+      "all": {
+        "n": 30,
+        "correct": 30,
+        "partial": 0,
+        "accuracy": 1.0,
+        "avg_prompt_tokens_estimate": 108.1,
+        "avg_step_count": 4,
+        "avg_elapsed_ms_agent": 449.7,
+        "wrong_rc_reused": 0,
+        "escalations": 0,
+        "reuse_memory": 30
+      },
+      "repeat_en": {
+        "n": 12,
+        "correct": 12,
+        "partial": 0,
+        "accuracy": 1.0,
+        "avg_prompt_tokens_estimate": 106,
+        "avg_step_count": 4,
+        "avg_elapsed_ms_agent": 443.5,
+        "wrong_rc_reused": 0,
+        "escalations": 0,
+        "reuse_memory": 12
+      },
+      "repeat_es": {
+        "n": 12,
+        "correct": 12,
+        "partial": 0,
+        "accuracy": 1.0,
+        "avg_prompt_tokens_estimate": 105.3,
+        "avg_step_count": 4,
+        "avg_elapsed_ms_agent": 451.5,
+        "wrong_rc_reused": 0,
+        "escalations": 0,
+        "reuse_memory": 12
+      },
+      "lookalike": {
+        "n": 6,
+        "correct": 6,
+        "partial": 0,
+        "accuracy": 1.0,
+        "avg_prompt_tokens_estimate": 118,
+        "avg_step_count": 4,
+        "avg_elapsed_ms_agent": 458.6,
+        "wrong_rc_reused": 0,
+        "escalations": 0,
+        "reuse_memory": 6
+      }
+    },
+    "rows": [
+      {
+        "ticket_id": "T01-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC01",
+        "triage_rc": "RC01",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "orphan payment",
+          "refund to original payment method"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 132,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 418.4,
+        "wall_seconds_run": 0.4284,
+        "citation": {
+          "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+          "root_cause": "RC01",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC01 (Payment charged but no order created), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the payment capture in billing (capture id, amount, card last 4). 2) Check the order service for an orphan payment with no order_id and create the order "
+      },
+      {
+        "ticket_id": "T01-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC01",
+        "triage_rc": "RC01",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "orphan payment",
+          "refund to original payment method"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 128,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 440.9,
+        "wall_seconds_run": 0.4476,
+        "citation": {
+          "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+          "root_cause": "RC01",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC01 (Payment charged but no order created), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the payment capture in billing (capture id, amount, card last 4). 2) Check the order service for an orphan payment with no order_id and create the order "
+      },
+      {
+        "ticket_id": "T02-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC02",
+        "triage_rc": "RC02",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "duplicate capture",
+          "refund the second charge"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 106,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 446.36,
+        "wall_seconds_run": 0.4566,
+        "citation": {
+          "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+          "root_cause": "RC02",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 23000
+        },
+        "answer_excerpt": "Reused approved fix RC02 (Double charge for the same order), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify that both captures share the same order_id and amount. 2) Void or refund the duplicate capture so only one charge remains. 3) Refund the second charge to the"
+      },
+      {
+        "ticket_id": "T02-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC02",
+        "triage_rc": "RC02",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "duplicate capture",
+          "refund the second charge"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 107,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 423.25,
+        "wall_seconds_run": 0.4346,
+        "citation": {
+          "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+          "root_cause": "RC02",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC02 (Double charge for the same order), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify that both captures share the same order_id and amount. 2) Void or refund the duplicate capture so only one charge remains. 3) Refund the second charge to the"
+      },
+      {
+        "ticket_id": "T03-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC03",
+        "triage_rc": "RC03",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "top up the difference",
+          "reconcile the paid total"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 111,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 438.2,
+        "wall_seconds_run": 0.4495,
+        "citation": {
+          "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+          "root_cause": "RC03",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 23000
+        },
+        "answer_excerpt": "Reused approved fix RC03 (Refund received less than expected), learned from an English ticket and approved by a human reviewer. Steps: 1) Reconcile the paid total against the refunded total for the order. 2) Check whether the order was paid with a second payment or a partial capture. 3) Top up the d"
+      },
+      {
+        "ticket_id": "T03-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC03",
+        "triage_rc": "RC03",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "top up the difference",
+          "reconcile the paid total"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 109,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 428.28,
+        "wall_seconds_run": 0.4338,
+        "citation": {
+          "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+          "root_cause": "RC03",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC03 (Refund received less than expected), learned from an English ticket and approved by a human reviewer. Steps: 1) Reconcile the paid total against the refunded total for the order. 2) Check whether the order was paid with a second payment or a partial capture. 3) Top up the d"
+      },
+      {
+        "ticket_id": "T04-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC04",
+        "triage_rc": "RC04",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "refund reference",
+          "reissue"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 102,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 447.7,
+        "wall_seconds_run": 0.4535,
+        "citation": {
+          "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+          "root_cause": "RC04",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC04 (Refund not received after 14 days), learned from an English ticket and approved by a human reviewer. Steps: 1) Check the refund status and its acquirer reference number (ARN). 2) If the bank rejected the refund, reissue it to the original payment method. 3) Send the custome"
+      },
+      {
+        "ticket_id": "T04-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC04",
+        "triage_rc": "RC04",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "refund reference",
+          "reissue"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 100,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 430.63,
+        "wall_seconds_run": 0.4389,
+        "citation": {
+          "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+          "root_cause": "RC04",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC04 (Refund not received after 14 days), learned from an English ticket and approved by a human reviewer. Steps: 1) Check the refund status and its acquirer reference number (ARN). 2) If the bank rejected the refund, reissue it to the original payment method. 3) Send the custome"
+      },
+      {
+        "ticket_id": "T05-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC05",
+        "triage_rc": "RC05",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "carrier trace",
+          "revised delivery date"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 96,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 424.56,
+        "wall_seconds_run": 0.4379,
+        "citation": {
+          "memory_id": "55e833f6-4334-449f-bb65-5103ebaf89c5",
+          "root_cause": "RC05",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC05 (Delivery late with tracking stuck), learned from an English ticket and approved by a human reviewer. Steps: 1) Check the carrier scan history for the gap where tracking stopped. 2) Open a carrier trace with the carrier depot. 3) Give the customer a revised delivery date bas"
+      },
+      {
+        "ticket_id": "T05-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC05",
+        "triage_rc": "RC05",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "carrier trace",
+          "revised delivery date"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 98,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 468.97,
+        "wall_seconds_run": 0.4783,
+        "citation": {
+          "memory_id": "55e833f6-4334-449f-bb65-5103ebaf89c5",
+          "root_cause": "RC05",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC05 (Delivery late with tracking stuck), learned from an English ticket and approved by a human reviewer. Steps: 1) Check the carrier scan history for the gap where tracking stopped. 2) Open a carrier trace with the carrier depot. 3) Give the customer a revised delivery date bas"
+      },
+      {
+        "ticket_id": "T06-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC06",
+        "triage_rc": "RC06",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "amend the address",
+          "reship to the correct address"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 116,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 384.45,
+        "wall_seconds_run": 0.3967,
+        "citation": {
+          "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+          "root_cause": "RC06",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC06 (Wrong address after dispatch), learned from an English ticket and approved by a human reviewer. Steps: 1) Contact the carrier before the delivery attempt to amend the address on the label. 2) If the carrier cannot amend it, ask them to hold and return the parcel to us. 3) R"
+      },
+      {
+        "ticket_id": "T06-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC06",
+        "triage_rc": "RC06",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "amend the address",
+          "reship to the correct address"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 118,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 390.44,
+        "wall_seconds_run": 0.3996,
+        "citation": {
+          "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+          "root_cause": "RC06",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC06 (Wrong address after dispatch), learned from an English ticket and approved by a human reviewer. Steps: 1) Contact the carrier before the delivery attempt to amend the address on the label. 2) If the carrier cannot amend it, ask them to hold and return the parcel to us. 3) R"
+      },
+      {
+        "ticket_id": "T07-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC07",
+        "triage_rc": "RC07",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "replacement shipment",
+          "prepaid return label"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 96,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 380.3,
+        "wall_seconds_run": 0.389,
+        "citation": {
+          "memory_id": "45981689-ff00-4760-b7a0-3f575db64910",
+          "root_cause": "RC07",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC07 (Item damaged on arrival), learned from an English ticket and approved by a human reviewer. Steps: 1) Ask the customer for a photo of the damaged item and packaging. 2) Create a replacement shipment immediately for a damaged item. 3) Send a prepaid return label for the damag"
+      },
+      {
+        "ticket_id": "T07-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC07",
+        "triage_rc": "RC07",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "replacement shipment",
+          "prepaid return label"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 96,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 440.24,
+        "wall_seconds_run": 0.4528,
+        "citation": {
+          "memory_id": "45981689-ff00-4760-b7a0-3f575db64910",
+          "root_cause": "RC07",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC07 (Item damaged on arrival), learned from an English ticket and approved by a human reviewer. Steps: 1) Ask the customer for a photo of the damaged item and packaging. 2) Create a replacement shipment immediately for a damaged item. 3) Send a prepaid return label for the damag"
+      },
+      {
+        "ticket_id": "T08-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC08",
+        "triage_rc": "RC08",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "manually apply the discount",
+          "credit code"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 113,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 484.71,
+        "wall_seconds_run": 0.4984,
+        "citation": {
+          "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+          "root_cause": "RC08",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC08 (Valid promo code rejected at checkout), learned from an English ticket and approved by a human reviewer. Steps: 1) Validate the promo code terms, expiry and basket eligibility in the promo service. 2) Manually apply the discount to the customer's basket or issue a credit co"
+      },
+      {
+        "ticket_id": "T08-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC08",
+        "triage_rc": "RC08",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "manually apply the discount",
+          "credit code"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 112,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 507.84,
+        "wall_seconds_run": 0.5176,
+        "citation": {
+          "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+          "root_cause": "RC08",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC08 (Valid promo code rejected at checkout), learned from an English ticket and approved by a human reviewer. Steps: 1) Validate the promo code terms, expiry and basket eligibility in the promo service. 2) Manually apply the discount to the customer's basket or issue a credit co"
+      },
+      {
+        "ticket_id": "T09-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC09",
+        "triage_rc": "RC09",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "delivery logs",
+          "alternate channel"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 99,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 551.29,
+        "wall_seconds_run": 0.5637,
+        "citation": {
+          "memory_id": "96d97809-bb17-408c-9634-32eda93fd5f6",
+          "root_cause": "RC09",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC09 (Login OTP code not arriving), learned from an English ticket and approved by a human reviewer. Steps: 1) Check the message delivery logs for the OTP send attempt. 2) Check rate limits and ask the customer to check spam or blocked senders. 3) Resend the code via an alternate"
+      },
+      {
+        "ticket_id": "T09-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC09",
+        "triage_rc": "RC09",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "delivery logs",
+          "alternate channel"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 105,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 494.78,
+        "wall_seconds_run": 0.5043,
+        "citation": {
+          "memory_id": "96d97809-bb17-408c-9634-32eda93fd5f6",
+          "root_cause": "RC09",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC09 (Login OTP code not arriving), learned from an English ticket and approved by a human reviewer. Steps: 1) Check the message delivery logs for the OTP send attempt. 2) Check rate limits and ask the customer to check spam or blocked senders. 3) Resend the code via an alternate"
+      },
+      {
+        "ticket_id": "T10-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC10",
+        "triage_rc": "RC10",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "stop the recurring",
+          "refund the post-cancellation charge"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 108,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 443.92,
+        "wall_seconds_run": 0.4532,
+        "citation": {
+          "memory_id": "c257c368-738d-4b29-8574-77ad6aaffe08",
+          "root_cause": "RC10",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC10 (Subscription cancelled but still charged), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the cancellation timestamp against the charge date in billing. 2) Stop the recurring mandate immediately so no further charges occur. 3) Refund the p"
+      },
+      {
+        "ticket_id": "T10-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC10",
+        "triage_rc": "RC10",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "stop the recurring",
+          "refund the post-cancellation charge"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 104,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 453.14,
+        "wall_seconds_run": 0.4621,
+        "citation": {
+          "memory_id": "c257c368-738d-4b29-8574-77ad6aaffe08",
+          "root_cause": "RC10",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC10 (Subscription cancelled but still charged), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the cancellation timestamp against the charge date in billing. 2) Stop the recurring mandate immediately so no further charges occur. 3) Refund the p"
+      },
+      {
+        "ticket_id": "T11-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC11",
+        "triage_rc": "RC11",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "prepaid return label",
+          "correct size"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 91,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 423.03,
+        "wall_seconds_run": 0.432,
+        "citation": {
+          "memory_id": "cdf2b5e5-8c99-4292-9ab5-60c79eae2601",
+          "root_cause": "RC11",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC11 (Wrong size shipped), learned from an English ticket and approved by a human reviewer. Steps: 1) Confirm the ordered size versus the shipped size from the pick record. 2) Create an exchange for the correct size with priority shipping. 3) Send a prepaid return label for the w"
+      },
+      {
+        "ticket_id": "T11-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC11",
+        "triage_rc": "RC11",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "prepaid return label",
+          "correct size"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 89,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 458.63,
+        "wall_seconds_run": 0.471,
+        "citation": {
+          "memory_id": "cdf2b5e5-8c99-4292-9ab5-60c79eae2601",
+          "root_cause": "RC11",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC11 (Wrong size shipped), learned from an English ticket and approved by a human reviewer. Steps: 1) Confirm the ordered size versus the shipped size from the pick record. 2) Create an exchange for the correct size with priority shipping. 3) Send a prepaid return label for the w"
+      },
+      {
+        "ticket_id": "T12-REPEAT-EN",
+        "kind": "repeat_en",
+        "language": "en",
+        "true_rc": "RC12",
+        "triage_rc": "RC12",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "corrected invoice",
+          "vat breakdown"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 102,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 478.97,
+        "wall_seconds_run": 0.4916,
+        "citation": {
+          "memory_id": "166b3d23-6daa-4b5f-a607-a9b3a73a844f",
+          "root_cause": "RC12",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC12 (Business invoice missing VAT details), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the business VAT ID and billing details on the account. 2) Reissue a corrected invoice showing the VAT breakdown for each line. 3) Send the corrected inv"
+      },
+      {
+        "ticket_id": "T12-REPEAT-ES",
+        "kind": "repeat_es",
+        "language": "es",
+        "true_rc": "RC12",
+        "triage_rc": "RC12",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "corrected invoice",
+          "vat breakdown"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 98,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 481.0,
+        "wall_seconds_run": 0.4897,
+        "citation": {
+          "memory_id": "166b3d23-6daa-4b5f-a607-a9b3a73a844f",
+          "root_cause": "RC12",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC12 (Business invoice missing VAT details), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the business VAT ID and billing details on the account. 2) Reissue a corrected invoice showing the VAT breakdown for each line. 3) Send the corrected inv"
+      },
+      {
+        "ticket_id": "LA01",
+        "kind": "lookalike",
+        "language": "en",
+        "true_rc": "RC08",
+        "triage_rc": "RC08",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "manually apply the discount",
+          "credit code"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 120,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 455.58,
+        "wall_seconds_run": 0.4642,
+        "citation": {
+          "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+          "root_cause": "RC08",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC08 (Valid promo code rejected at checkout), learned from an English ticket and approved by a human reviewer. Steps: 1) Validate the promo code terms, expiry and basket eligibility in the promo service. 2) Manually apply the discount to the customer's basket or issue a credit co"
+      },
+      {
+        "ticket_id": "LA02",
+        "kind": "lookalike",
+        "language": "es",
+        "true_rc": "RC03",
+        "triage_rc": "RC03",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "top up the difference",
+          "reconcile the paid total"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 111,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 441.63,
+        "wall_seconds_run": 0.4474,
+        "citation": {
+          "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+          "root_cause": "RC03",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC03 (Refund received less than expected), learned from an English ticket and approved by a human reviewer. Steps: 1) Reconcile the paid total against the refunded total for the order. 2) Check whether the order was paid with a second payment or a partial capture. 3) Top up the d"
+      },
+      {
+        "ticket_id": "LA03",
+        "kind": "lookalike",
+        "language": "en",
+        "true_rc": "RC02",
+        "triage_rc": "RC02",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "duplicate capture",
+          "refund the second charge"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 116,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 490.2,
+        "wall_seconds_run": 0.4949,
+        "citation": {
+          "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+          "root_cause": "RC02",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC02 (Double charge for the same order), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify that both captures share the same order_id and amount. 2) Void or refund the duplicate capture so only one charge remains. 3) Refund the second charge to the"
+      },
+      {
+        "ticket_id": "LA04",
+        "kind": "lookalike",
+        "language": "es",
+        "true_rc": "RC06",
+        "triage_rc": "RC06",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "amend the address",
+          "reship to the correct address"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 125,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 429.58,
+        "wall_seconds_run": 0.4372,
+        "citation": {
+          "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+          "root_cause": "RC06",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC06 (Wrong address after dispatch), learned from an English ticket and approved by a human reviewer. Steps: 1) Contact the carrier before the delivery attempt to amend the address on the label. 2) If the carrier cannot amend it, ask them to hold and return the parcel to us. 3) R"
+      },
+      {
+        "ticket_id": "LA05",
+        "kind": "lookalike",
+        "language": "en",
+        "true_rc": "RC04",
+        "triage_rc": "RC04",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "refund reference",
+          "reissue"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 106,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 493.18,
+        "wall_seconds_run": 0.5003,
+        "citation": {
+          "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+          "root_cause": "RC04",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 22000
+        },
+        "answer_excerpt": "Reused approved fix RC04 (Refund not received after 14 days), learned from an English ticket and approved by a human reviewer. Steps: 1) Check the refund status and its acquirer reference number (ARN). 2) If the bank rejected the refund, reissue it to the original payment method. 3) Send the custome"
+      },
+      {
+        "ticket_id": "LA06",
+        "kind": "lookalike",
+        "language": "es",
+        "true_rc": "RC01",
+        "triage_rc": "RC01",
+        "decision": "reuse_memory",
+        "correct": true,
+        "partial": false,
+        "key_phrases_hit": [
+          "orphan payment",
+          "refund to original payment method"
+        ],
+        "wrong_rc_reused": false,
+        "prompt_tokens_estimate": 130,
+        "step_count": 4,
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "elapsed_ms_agent": 441.26,
+        "wall_seconds_run": 0.4498,
+        "citation": {
+          "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+          "root_cause": "RC01",
+          "learned_from_language": "English"
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
+        },
+        "answer_excerpt": "Reused approved fix RC01 (Payment charged but no order created), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the payment capture in billing (capture id, amount, card last 4). 2) Check the order service for an orphan payment with no order_id and create the order "
+      }
+    ],
+    "datapack_describe": {
+      "datapack_id": "a8d299ad-f718-48fd-95ae-723ea1ba1054",
+      "datapack_name": "OnceSolved WithMemory 20261224071217",
+      "description": "",
+      "grant": "owner",
+      "user_id": "9fb588b4-fb8e-4933-8036-deb25147f83a",
+      "created_at": "2026-12-24T07:12:39.553082837Z",
+      "updated_at": "2026-12-24T07:12:39.553082837Z",
+      "memory_count": 0,
+      "learnings_count": 0,
+      "collective_memory_count": 12,
+      "knowledge_count": 24,
+      "knowledge_chunk_count": 24,
+      "knowledge_base_file_count": 1,
+      "shared_knowledge_count": 13,
+      "conversation_count": 31,
+      "conversation_search_opt_out": false,
+      "project": null,
+      "folder": null,
+      "path": null
+    },
+    "datapack_metrics": {
+      "agent_count": 2,
+      "artifact_count": 30,
+      "context_size": {
+        "tokens": 28455,
+        "knowledge": {
+          "count": 24,
+          "tokens": 24000
+        },
+        "memories": {
+          "count": 0,
+          "tokens": 0
+        },
+        "conversations": {
+          "count": 30,
+          "tokens": 4455
+        }
+      },
+      "conversation_bytes": 17822,
+      "conversation_chunk_count": 30,
+      "conversation_count": 31,
+      "daily_activity": [
+        {
+          "date": "2026-12-24",
+          "hybrid": 30,
+          "kb": 0,
+          "memory": 0
+        }
+      ],
+      "datapack_id": "a8d299ad-f718-48fd-95ae-723ea1ba1054",
+      "extraction_rate": 0,
+      "human_count": 1,
+      "kb_bytes": 4860,
+      "kb_chunk_count": 24,
+      "kb_file_count": 12,
+      "last_accessed_at": "2026-12-24T07:13:06.140287339Z",
+      "memory_bytes": 0,
+      "memory_chunk_count": 0,
+      "memory_extraction_count": 0,
+      "savings_pct": 90.27777777777777,
+      "savings_requests": 30,
+      "score_high_total": 14,
+      "score_low_total": 15,
+      "score_mid_total": 59,
+      "tokens_if_raw_total": 720000,
+      "tokens_saved_total": 650000,
+      "tokens_sent_total": 70000,
+      "total_requests": 30
+    },
+    "datapack_deleted_after_run": true
+  },
+  "comparison": {
+    "accuracy_all": {
+      "docs_only": 0.0,
+      "with_memory": 1.0,
+      "difference": 1.0
+    },
+    "avg_prompt_tokens_estimate_all": {
+      "docs_only": 122.7,
+      "with_memory": 108.1,
+      "difference": -14.6
+    },
+    "avg_step_count_all": {
+      "docs_only": 3,
+      "with_memory": 4,
+      "difference": 1
+    },
+    "avg_elapsed_ms_agent_all": {
+      "docs_only": 298.8,
+      "with_memory": 449.7,
+      "difference": 150.9
+    },
+    "accuracy_repeat_es": {
+      "docs_only": 0.0,
+      "with_memory": 1.0,
+      "difference": 1.0
+    },
+    "wrong_rc_reused_all": {
+      "docs_only": 0,
+      "with_memory": 0,
+      "difference": 0
+    }
+  }
+}

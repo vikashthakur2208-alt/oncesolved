@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+presentation/work/
+presentation/slides/
+*.mp4
+.meko/

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "T01-LEARN",
+    "kind": "learn",
+    "root_cause": "RC01",
+    "language": "en",
+    "text": "Hi, I was charged but no order, and I never got an order confirmation. My card shows the payment taken. Order page is empty. Please help."
+  },
+  {
+    "id": "T01-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC01",
+    "language": "en",
+    "text": "Hello, payment taken but no order again for my second purchase. I paid but no order was created and there is no confirmation email."
+  },
+  {
+    "id": "T01-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC01",
+    "language": "es",
+    "text": "Hola, me cobraron pero sin pedido. El pago aparece en mi tarjeta y no tengo confirmación de pedido. ¿Qué pueden hacer?"
+  },
+  {
+    "id": "T02-LEARN",
+    "kind": "learn",
+    "root_cause": "RC02",
+    "language": "en",
+    "text": "I was charged twice for the same order — a double charge on my card for one purchase of headphones. Please fix the duplicate."
+  },
+  {
+    "id": "T02-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC02",
+    "language": "en",
+    "text": "My card was charged two times for a single order of shoes. This is a duplicate charge for one order."
+  },
+  {
+    "id": "T02-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC02",
+    "language": "es",
+    "text": "Me cobraron dos veces por el mismo pedido de unos auriculares. Es un cargo duplicado, solo compré una vez."
+  },
+  {
+    "id": "T03-LEARN",
+    "kind": "learn",
+    "root_cause": "RC03",
+    "language": "en",
+    "text": "My refund was less than expected — a partial refund for the jacket I returned. I got less money back than I paid. Can you check?"
+  },
+  {
+    "id": "T03-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC03",
+    "language": "en",
+    "text": "The refund amount is wrong for my returned shoes; I received a partial refund and got less money back than the order total."
+  },
+  {
+    "id": "T03-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC03",
+    "language": "es",
+    "text": "Mi reembolso fue menor de lo esperado, fue un reembolso parcial y me devolvieron menos dinero del total del pedido."
+  },
+  {
+    "id": "T04-LEARN",
+    "kind": "learn",
+    "root_cause": "RC04",
+    "language": "en",
+    "text": "My refund not received after 14 days — still no refund after two weeks since the return was accepted. Where is my money?"
+  },
+  {
+    "id": "T04-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC04",
+    "language": "en",
+    "text": "It has been over two weeks and the refund missing after 14 days has still not arrived in my account."
+  },
+  {
+    "id": "T04-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC04",
+    "language": "es",
+    "text": "Han pasado 14 días y mi reembolso no recibido después de 14 días aún no llega a mi cuenta."
+  },
+  {
+    "id": "T05-LEARN",
+    "kind": "learn",
+    "root_cause": "RC05",
+    "language": "en",
+    "text": "My delivery is late and tracking is stuck — the parcel has not moved for days and tracking has not moved since Monday."
+  },
+  {
+    "id": "T05-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC05",
+    "language": "en",
+    "text": "The delivery is late and tracking is stuck in transit since last week. No scan updates at all."
+  },
+  {
+    "id": "T05-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC05",
+    "language": "es",
+    "text": "Mi entrega está retrasada y el rastreo está detenido desde hace días, el seguimiento no se ha movido."
+  },
+  {
+    "id": "T06-LEARN",
+    "kind": "learn",
+    "root_cause": "RC06",
+    "language": "en",
+    "text": "I gave the wrong address after dispatch — it was dispatched to my old flat. The carrier holding the parcel needs the new address amended."
+  },
+  {
+    "id": "T06-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC06",
+    "language": "en",
+    "text": "The address changed after shipment because I moved; the parcel went to the wrong address after dispatch."
+  },
+  {
+    "id": "T06-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC06",
+    "language": "es",
+    "text": "La dirección es incorrecta después del envío, el pedido salió para mi dirección anterior y necesito cambiarla."
+  },
+  {
+    "id": "T07-LEARN",
+    "kind": "learn",
+    "root_cause": "RC07",
+    "language": "en",
+    "text": "The item arrived damaged — the headphones were broken on arrival with crushed packaging. I need a replacement."
+  },
+  {
+    "id": "T07-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC07",
+    "language": "en",
+    "text": "My new lamp arrived damaged and the shade is broken on arrival. Please replace it."
+  },
+  {
+    "id": "T07-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC07",
+    "language": "es",
+    "text": "El producto llegó dañado, la lámpara está rota al llegar y la caja está aplastada."
+  },
+  {
+    "id": "T08-LEARN",
+    "kind": "learn",
+    "root_cause": "RC08",
+    "language": "en",
+    "text": "A valid promo code rejected at checkout — my promo code not accepted even though it is in date. The coupon rejected at checkout should work."
+  },
+  {
+    "id": "T08-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC08",
+    "language": "en",
+    "text": "My coupon rejected at checkout again; the promo code not accepted message appears although the code is valid."
+  },
+  {
+    "id": "T08-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC08",
+    "language": "es",
+    "text": "Mi código promocional válido fue rechazado en el pago, el cupón rechazado no se acepta aunque está vigente."
+  },
+  {
+    "id": "T09-LEARN",
+    "kind": "learn",
+    "root_cause": "RC09",
+    "language": "en",
+    "text": "The OTP not arriving — the verification code not received on my phone, and login code not arriving after three tries."
+  },
+  {
+    "id": "T09-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC09",
+    "language": "en",
+    "text": "My OTP never arrives by SMS. The code not arriving is stopping me logging in."
+  },
+  {
+    "id": "T09-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC09",
+    "language": "es",
+    "text": "El código OTP no llega a mi teléfono, el código de verificación no llega y no puedo iniciar sesión."
+  },
+  {
+    "id": "T10-LEARN",
+    "kind": "learn",
+    "root_cause": "RC10",
+    "language": "en",
+    "text": "My cancelled subscription still charged me this month — charged after cancellation, even though I cancelled last week."
+  },
+  {
+    "id": "T10-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC10",
+    "language": "en",
+    "text": "I cancelled but me cobraron— sorry, I mean my subscription cancelled but charged again on the next billing date."
+  },
+  {
+    "id": "T10-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC10",
+    "language": "es",
+    "text": "Mi suscripción está cancelada pero cobraron otra vez este mes, es un cobro después de cancelar."
+  },
+  {
+    "id": "T11-LEARN",
+    "kind": "learn",
+    "root_cause": "RC11",
+    "language": "en",
+    "text": "You sent the wrong size — I ordered medium but the wrong size shipped, size does not match my order label."
+  },
+  {
+    "id": "T11-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC11",
+    "language": "en",
+    "text": "The parcel has the wrong size shipped again, a large instead of the medium I ordered."
+  },
+  {
+    "id": "T11-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC11",
+    "language": "es",
+    "text": "Me enviaron otra talla, pedí la mediana y llegó una talla equivocada enviada."
+  },
+  {
+    "id": "T12-LEARN",
+    "kind": "learn",
+    "root_cause": "RC12",
+    "language": "en",
+    "text": "My business invoice missing VAT — there is no VAT number on invoice and the invoice incorrect VAT amount for our accounts."
+  },
+  {
+    "id": "T12-REPEAT-EN",
+    "kind": "repeat_en",
+    "root_cause": "RC12",
+    "language": "en",
+    "text": "The invoice missing VAT details again for this month's order; our accountant cannot file it."
+  },
+  {
+    "id": "T12-REPEAT-ES",
+    "kind": "repeat_es",
+    "root_cause": "RC12",
+    "language": "es",
+    "text": "Mi factura sin VAT, el número de VAT no aparece en la factura de mi empresa."
+  },
+  {
+    "id": "LA01",
+    "kind": "lookalike",
+    "root_cause": "RC08",
+    "misleading_rc": "RC03",
+    "language": "en",
+    "text": "I want a refund of the price difference because a valid promo code rejected at checkout — the promo code not accepted, so I paid full price."
+  },
+  {
+    "id": "LA02",
+    "kind": "lookalike",
+    "root_cause": "RC03",
+    "misleading_rc": "RC04",
+    "language": "es",
+    "text": "Me llegó un reembolso parcial, menor de lo esperado, me devolvieron menos dinero del total. No es que no haya llegado nada."
+  },
+  {
+    "id": "LA03",
+    "kind": "lookalike",
+    "root_cause": "RC02",
+    "misleading_rc": "RC01",
+    "language": "en",
+    "text": "The order is confirmed and exists, but I was charged twice for the same order — a double charge for one order, so this is not a missing order."
+  },
+  {
+    "id": "LA04",
+    "kind": "lookalike",
+    "root_cause": "RC06",
+    "misleading_rc": "RC05",
+    "language": "es",
+    "text": "El rastreo está detenido porque la dirección incorrecta después del envío quedó en la etiqueta y el transportista está reteniendo el paquete."
+  },
+  {
+    "id": "LA05",
+    "kind": "lookalike",
+    "root_cause": "RC04",
+    "misleading_rc": "RC03",
+    "language": "en",
+    "text": "Refund not received after 14 days — still no refund after two weeks, nothing has arrived at all, not a partial amount."
+  },
+  {
+    "id": "LA06",
+    "kind": "lookalike",
+    "root_cause": "RC01",
+    "misleading_rc": "RC02",
+    "language": "es",
+    "text": "Me cobraron una sola vez pero sin pedido: cobrado una vez pero sin pedido, solo hay un pago y ninguna confirmación de pedido."
+  }
+]

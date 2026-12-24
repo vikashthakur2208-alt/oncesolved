@@ -1,0 +1,249 @@
+{
+  "backend": "meko",
+  "datapack_name": "OnceSolved Demo",
+  "datapack_id": "d01fcf28-cd52-4141-9f7d-57cc48305ee4",
+  "events": [
+    {
+      "step": "spanish_before_learning",
+      "ticket": "T01-REPEAT-ES",
+      "trace": {
+        "ticket_id": "T01-REPEAT-ES",
+        "language": "es",
+        "triage_rc": "RC01",
+        "triage_language": "es",
+        "triage_scores": {
+          "RC01": 5,
+          "RC02": 1
+        },
+        "triage_decisive": true,
+        "backend": "meko",
+        "datapack_id": "d01fcf28-cd52-4141-9f7d-57cc48305ee4",
+        "conversation_id": "934211c41b68f832ba9d574fadbe32c5",
+        "decision": "kb_solve",
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "step_count": 3,
+        "search_query": "Payment charged but no order created charged but no order charged once but no order",
+        "search_force_source": "auto",
+        "search_result_counts": {
+          "knowledge_base": 1,
+          "memory": 0
+        },
+        "meko_token_savings": {
+          "total_tokens": 1000,
+          "knowledge_base": {
+            "tokens_sent": 1000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "citation": null,
+        "wrong_reuse_avoided_rcs": [],
+        "prompt_tokens_estimate": 160,
+        "prompt_chars": 639,
+        "elapsed_ms": 259.58,
+        "answer": "From the product docs: Document: RC01 Section: Payments and missing orders  Payments are captured by our payment provider and orders are created by the order service. Possible states include authorised-not-captured, captured-with-order, and captured-without-order. Refunds normally return to the original payment method and can take 3-5 business days depending on the bank. Agents should always verify the capture state before promising an order or a refund, and should quote a reference number in every customer reply. A specialist should verify the account-specific details before acting, and draft a fix for human approval if this resolves the ticket."
+      }
+    },
+    {
+      "step": "learn_approve",
+      "ticket": "T01-LEARN",
+      "candidate": {
+        "memory_id": "015579cb-e3b8-48c7-aaed-28c547601e32",
+        "root_cause": "RC01",
+        "text": "RESOLVED FIX RC01 | Payment charged but no order created | Learned from: English ticket | Steps: 1) Verify the payment capture in billing (capture id, amount, card last 4). 2) Check the order service for an orphan payment with no order_id and create the order safely if the capture is valid. 3) If no order can be created, refund to original payment method within 3-5 business days. 4) Confirm to the customer with the new order number or the refund reference. | Approved by a human reviewer before promotion.",
+        "status": "learning_pending_human_approval",
+        "candidate_source": "simulated_specialist_draft_from_playbook"
+      },
+      "approval": {
+        "memory_id": "015579cb-e3b8-48c7-aaed-28c547601e32",
+        "approver": "vikash_kumar_human_reviewer",
+        "promote_result": {
+          "inserted_ids": [
+            "015579cb-e3b8-48c7-aaed-28c547601e32"
+          ],
+          "updated_ids": [],
+          "not_found_ids": []
+        },
+        "status": "promoted"
+      },
+      "promoted_before_approval": false
+    },
+    {
+      "step": "spanish_after_learning",
+      "ticket": "T01-REPEAT-ES",
+      "trace": {
+        "ticket_id": "T01-REPEAT-ES",
+        "language": "es",
+        "triage_rc": "RC01",
+        "triage_language": "es",
+        "triage_scores": {
+          "RC01": 5,
+          "RC02": 1
+        },
+        "triage_decisive": true,
+        "backend": "meko",
+        "datapack_id": "d01fcf28-cd52-4141-9f7d-57cc48305ee4",
+        "conversation_id": "787ab2783cdc6685868a990db58edddb",
+        "decision": "reuse_memory",
+        "steps": [
+          "triage",
+          "context_search",
+          "reuse_promoted_memory",
+          "qa_exact_signature_check"
+        ],
+        "step_count": 4,
+        "search_query": "Payment charged but no order created charged but no order charged once but no order",
+        "search_force_source": "auto",
+        "search_result_counts": {
+          "knowledge_base": 2,
+          "memory": 0
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 10000
+        },
+        "citation": {
+          "memory_id": "015579cb-e3b8-48c7-aaed-28c547601e32",
+          "root_cause": "RC01",
+          "learned_from_language": "English"
+        },
+        "wrong_reuse_avoided_rcs": [],
+        "prompt_tokens_estimate": 128,
+        "prompt_chars": 514,
+        "elapsed_ms": 324.79,
+        "answer": "Reused approved fix RC01 (Payment charged but no order created), learned from an English ticket and approved by a human reviewer. Steps: 1) Verify the payment capture in billing (capture id, amount, card last 4). 2) Check the order service for an orphan payment with no order_id and create the order safely if the capture is valid. 3) If no order can be created, refund to original payment method within 3-5 business days. 4) Confirm to the customer with the new order number or the refund reference. (Source: Meko memory 015579cb-e3b8-48c7-aaed-28c547601e32.)"
+      }
+    },
+    {
+      "step": "lookalike_guard",
+      "ticket": "LA03",
+      "true_rc": "RC02",
+      "trace": {
+        "ticket_id": "LA03",
+        "language": "en",
+        "triage_rc": "RC02",
+        "triage_language": "en",
+        "triage_scores": {
+          "RC01": 2,
+          "RC02": 8,
+          "RC10": 1
+        },
+        "triage_decisive": true,
+        "backend": "meko",
+        "datapack_id": "d01fcf28-cd52-4141-9f7d-57cc48305ee4",
+        "conversation_id": "83b8984b1d253fb915145afac579d258",
+        "decision": "kb_solve",
+        "steps": [
+          "triage",
+          "context_search",
+          "kb_solve"
+        ],
+        "step_count": 3,
+        "search_query": "Double charge for the same order charged twice for the same order double charge",
+        "search_force_source": "auto",
+        "search_result_counts": {
+          "knowledge_base": 2,
+          "memory": 0
+        },
+        "meko_token_savings": {
+          "total_tokens": 2000,
+          "knowledge_base": {
+            "tokens_sent": 2000,
+            "tokens_saved": 0
+          },
+          "tokens_saved": 11000
+        },
+        "citation": null,
+        "wrong_reuse_avoided_rcs": [
+          "RC01"
+        ],
+        "prompt_tokens_estimate": 270,
+        "prompt_chars": 1082,
+        "elapsed_ms": 377.4,
+        "answer": "From the product docs: Document: RC02 Section: Duplicate payments  A duplicate payment can happen when a checkout request is retried. Billing logs show each capture with its order reference, amount and timestamp. Customers should be asked for the last 4 digits and the approximate times of both charges. Duplicate amounts are normally returned to the source account within 3-5 business days after the duplicate is confirmed. A specialist should verify the account-specific details before acting, and draft a fix for human approval if this resolves the ticket."
+      }
+    }
+  ],
+  "datapack_describe": {
+    "datapack_id": "d01fcf28-cd52-4141-9f7d-57cc48305ee4",
+    "datapack_name": "OnceSolved Demo",
+    "description": "",
+    "grant": "owner",
+    "user_id": "9fb588b4-fb8e-4933-8036-deb25147f83a",
+    "created_at": "2026-12-24T07:11:59.254649299Z",
+    "updated_at": "2026-12-24T07:11:59.254649299Z",
+    "memory_count": 0,
+    "learnings_count": 0,
+    "collective_memory_count": 1,
+    "knowledge_count": 13,
+    "knowledge_chunk_count": 13,
+    "knowledge_base_file_count": 1,
+    "shared_knowledge_count": 2,
+    "conversation_count": 4,
+    "conversation_search_opt_out": false,
+    "project": null,
+    "folder": null,
+    "path": null
+  },
+  "datapack_metrics": {
+    "agent_count": 2,
+    "artifact_count": 3,
+    "context_size": {
+      "tokens": 13539,
+      "knowledge": {
+        "count": 13,
+        "tokens": 13000
+      },
+      "memories": {
+        "count": 0,
+        "tokens": 0
+      },
+      "conversations": {
+        "count": 3,
+        "tokens": 539
+      }
+    },
+    "conversation_bytes": 2159,
+    "conversation_chunk_count": 3,
+    "conversation_count": 4,
+    "daily_activity": [
+      {
+        "date": "2026-12-24",
+        "hybrid": 3,
+        "kb": 0,
+        "memory": 0
+      }
+    ],
+    "datapack_id": "d01fcf28-cd52-4141-9f7d-57cc48305ee4",
+    "extraction_rate": 0,
+    "human_count": 1,
+    "kb_bytes": 4860,
+    "kb_chunk_count": 13,
+    "kb_file_count": 12,
+    "last_accessed_at": "2026-12-24T07:12:12.669363694Z",
+    "memory_bytes": 0,
+    "memory_chunk_count": 0,
+    "memory_extraction_count": 0,
+    "savings_pct": 84.21052631578948,
+    "savings_requests": 3,
+    "score_high_total": 0,
+    "score_low_total": 4,
+    "score_mid_total": 2,
+    "tokens_if_raw_total": 38000,
+    "tokens_saved_total": 32000,
+    "tokens_sent_total": 6000,
+    "total_requests": 3
+  }
+}
