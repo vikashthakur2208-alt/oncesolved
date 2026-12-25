@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test test/triage.test.mjs",
     "dev": "npx wrangler dev",
     "deploy": "npx wrangler deploy"
   }

@@ -7,6 +7,78 @@ solo, on **Meko + YugabyteDB** (Meko is Yugabyte's context engine).
 
 > If one agent fixed it yesterday, every agent knows it today.
 
+## Live upgrade (verified)
+
+- **Live judge demo:** https://vikashthakur2208-alt.github.io/oncesolved/
+  (GitHub Pages from `docs/`; verified opened and run in a real browser —
+  Spanish cold ticket: `cold_escalate`, RC01, 5 steps, 0.8 ms measured
+  in-page, token figure a labelled chars/4 estimate, private candidate
+  drafted; one-click Promote; same ticket again: `warm_reuse`, 4 steps,
+  0.6 ms, memory citation, SHA-256 verify match; lookalike guard 0/6 wrong
+  reuses with RC01 promoted. A reload restores state from localStorage and
+  re-running the same ticket in the same state returns the stored trace —
+  crash/resume + idempotency, nothing duplicates.)
+- **New demo video (1:53.6, 113.6 s verified by ffprobe):**
+  https://github.com/vikashthakur2208-alt/oncesolved/releases/tag/live-demo-v2
+  (MP4 asset `OnceSolved-live-demo.mp4`, recorded from the live page;
+  builder: `scripts/make_live_demo_video.py`)
+- **Cloudflare Worker live path (`web/`):** written and unit-tested
+  (`node --test web/test/triage.test.mjs`, 4/4; pipeline exercised locally
+  cold 5 steps → promote → warm 4 steps, lookalike RC02 correctly not
+  reusing RC01). It is **not deployed to workers.dev yet** — exact blocker:
+  no Cloudflare/Gemini/Meko-Cloud secrets exist in this build environment.
+  `LIVE_DEPLOY.md` lists the secure deploy steps; `/api/health` reports
+  `configured:false` until secrets are set, and token figures then stay a
+  labelled estimate instead of real Gemini `usageMetadata` (recorded by the
+  Worker code path when `GEMINI_API_KEY` is present — not yet run live).
+- **Two governed stores:** private hypotheses
+  (`oncesolved-private-hypotheses`, never reused as fixes) vs confirmed
+  memory (`oncesolved-confirmed-memory`, human-promoted only, exact-RC
+  guard). Lessons applied from peer entries' *product shape* only — no
+  competitor code, copy, branding or numbers are used anywhere here.
+
+### Meko coverage — honest status
+
+| Surface | OnceSolved status |
+|---|---|
+| Datapacks | Python: one fresh datapack per run/arm (real local Meko). Worker pins two governed datapacks (private/confirmed) from env; Pages demo keeps two separate browser stores, labelled as such |
+| `context_search` | Python: real MCP before solving. Worker: MCP call to the pinned confirmed datapack only when `MEKO_MCP_URL`+`MEKO_TOKEN` secrets exist (trace says `configured:false` otherwise; D1/memory search labelled) |
+| Knowledge base | 12 docs uploaded via `meko-cli` (Python path); Worker embeds the same KB excerpts from `data/kb/` |
+| `memory_add` / `memory_promote` | Python: learnings → human approval → promote → delete on reject. Worker: D1 candidates → idempotent promote (`UNIQUE(source_candidate_id)`). Pages: one-click promote button |
+| Conversations / artifacts | Python: one conversation + trace artifact per ticket. Worker/Pages: trace JSON SHA-256 hashed and verifiable (Pages verify clicked live: match) |
+| `datapack_describe` / metrics | Python: real, recorded per run |
+| `track_token_usage` | **Not implemented** — pending Meko Cloud token; not claimed |
+| `selflearning_*` | **Not used** — not claimed |
+
+### Benchmark rerun (this repo, real local Meko)
+
+Latest run saved in `results/benchmark.json` (generated 2026-12-25 19:50
+build-machine time; two fresh datapacks, same 30 test tickets both arms):
+
+| Arm | Correct | Avg steps | Avg ms | Avg prompt-token estimate | Wrong RC reused | Escalations | Reuses |
+|---|---|---|---|---|---|---|---|
+| Documents only | 0/30 | 3.0 | 412.5 | 122.7 | 0 | 11 | 0 |
+| With memory | 30/30 | 4.0 | 509.3 | 108.1 | 0 | 0 | 30 |
+
+Steps here count the Python pipeline (`reuse_promoted_memory` +
+`qa_exact_signature_check` make the warm Python path 4, not fewer — the
+claim is correctness/reuse with 0 wrong reuses, not Python latency).
+Tokens are labelled chars/4 estimates next to Meko's own `token_savings`
+per row in the JSON. Circularity disclosure from the original benchmark
+stands unchanged (see below and `docs/BENCHMARK_METHOD.md`).
+
+### Honest comparison with peer ContextCon entries (checked 25–26 Dec 2026)
+
+| | OnceSolved (ours) | ResolveLoop | CrossTrail |
+|---|---|---|---|
+| Live demo | GitHub Pages — verified run in browser this session; Worker pending secrets | `resolveloop.tito81.workers.dev` returned HTTP 200 when checked | `rickramoso.github.io/crosstrail/` returned HTTP 200 when checked |
+| Meko coverage | Local Meko: search, KB, learn/promote, conversations, artifacts, describe. No `track_token_usage`/`selflearning_*` claim | README claims all 8 primitives incl. token tracking + self-learning (not rerun by us) | README claims Meko Cloud dual datapacks, 181 calls (claimed, not rerun by us) |
+| Evaluation | 30 controlled tickets, same set both arms, fresh datapacks, 0 wrong reuses; simulated learning disclosed | README-reported cold→warm pair metrics (not rerun by us) | README-claimed 1,800 synthetic events / 45 accounts, 8 attacks + 4 benign lookalikes, precision/recall 100%/100% — **claimed in its README, synthetic data, not rerun or verified by us** |
+| Demo length | New video 1:53.6; original 3m14s YouTube | README states 1:52 | README currently links a walkthrough claiming 3m47s; a second supplied video ID's title was verified but its length was not verified in this run |
+
+Peer numbers above are labelled claimed/README-reported where they are not
+ours. Our results are only the ones measured in this repo.
+
 ## The demo in 30 seconds
 
 1. A **Spanish** ticket arrives: *"me cobraron pero sin pedido"*.
