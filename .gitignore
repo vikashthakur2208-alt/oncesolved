@@ -4,3 +4,8 @@ presentation/work/
 presentation/slides/
 *.mp4
 .meko/
+
+# web live build
+node_modules/
+.wrangler/
+.dev.vars

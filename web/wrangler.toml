@@ -1,0 +1,30 @@
+# OnceSolved — Cloudflare Worker (live path). Secrets are set with
+# `npx wrangler secret put NAME` — never commit real keys.
+name = "oncesolved"
+main = "src/index.js"
+compatibility_date = "2026-12-24"
+
+[assets]
+directory = "../docs"
+binding = "ASSETS"
+
+[vars]
+MEKO_PRIVATE_DATAPACK = "oncesolved-private-hypotheses"
+MEKO_CONFIRMED_DATAPACK = "oncesolved-confirmed-memory"
+GEMINI_MODEL = "gemini-2.5-flash-lite"
+
+# D1 (optional but recommended): create with
+#   npx wrangler d1 create oncesolved
+# then uncomment and fill database_id, and apply schema.sql:
+#   npx wrangler d1 execute oncesolved --file=schema.sql
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "oncesolved"
+# database_id = "REPLACE_AFTER_CREATE"
+
+# Secrets to set when available (Worker stays honest without them:
+# /api/health reports configured=false and tokens fall back to a labelled
+# chars/4 estimate instead of real Gemini usageMetadata):
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put MEKO_MCP_URL
+#   npx wrangler secret put MEKO_TOKEN

@@ -1,6 +1,6 @@
 {
   "backend": "meko",
-  "generated_at_local": "2026-12-24 07:13:06",
+  "generated_at_local": "2026-12-25 19:50:14",
   "methodology": {
     "test_tickets": "30 = 12 English repeats + 12 Spanish repeats + 6 lookalikes",
     "learning_tickets": "12 English first tickets, namespaced RC01-RC12",
@@ -10,8 +10,8 @@
     "circularity_disclosure": "Learning-phase candidate fixes are drafted from the resolution playbook by a simulated specialist and approved by a simulated reviewer. Test-ticket solving never reads key phrases; grading does. This mirrors a human-approved loop but is simulated in the benchmark."
   },
   "docs_only": {
-    "datapack_name": "OnceSolved DocsOnly 20261224071217",
-    "datapack_id": "85f71263-e8b0-48fd-b3c6-e2c3279b08b5",
+    "datapack_name": "OnceSolved DocsOnly 20261225194920",
+    "datapack_id": "b7285f54-9bd8-4979-98e4-8eb6dd8ed631",
     "use_memory": false,
     "learning_log": [],
     "summary": {
@@ -22,7 +22,7 @@
         "accuracy": 0.0,
         "avg_prompt_tokens_estimate": 122.7,
         "avg_step_count": 3,
-        "avg_elapsed_ms_agent": 298.8,
+        "avg_elapsed_ms_agent": 412.5,
         "wrong_rc_reused": 0,
         "escalations": 11,
         "reuse_memory": 0
@@ -34,7 +34,7 @@
         "accuracy": 0.0,
         "avg_prompt_tokens_estimate": 148.2,
         "avg_step_count": 3,
-        "avg_elapsed_ms_agent": 271.1,
+        "avg_elapsed_ms_agent": 440.8,
         "wrong_rc_reused": 0,
         "escalations": 0,
         "reuse_memory": 0
@@ -46,7 +46,7 @@
         "accuracy": 0.0,
         "avg_prompt_tokens_estimate": 65.4,
         "avg_step_count": 3,
-        "avg_elapsed_ms_agent": 332.1,
+        "avg_elapsed_ms_agent": 422.8,
         "wrong_rc_reused": 0,
         "escalations": 9,
         "reuse_memory": 0
@@ -58,7 +58,7 @@
         "accuracy": 0.0,
         "avg_prompt_tokens_estimate": 186,
         "avg_step_count": 3,
-        "avg_elapsed_ms_agent": 287.7,
+        "avg_elapsed_ms_agent": 335.1,
         "wrong_rc_reused": 0,
         "escalations": 2,
         "reuse_memory": 0
@@ -83,8 +83,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 253.41,
-        "wall_seconds_run": 0.2634,
+        "elapsed_ms_agent": 2176.74,
+        "wall_seconds_run": 2.1893,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -114,8 +114,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 305.15,
-        "wall_seconds_run": 0.3119,
+        "elapsed_ms_agent": 969.53,
+        "wall_seconds_run": 0.9795,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -140,8 +140,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 231.98,
-        "wall_seconds_run": 0.2389,
+        "elapsed_ms_agent": 288.72,
+        "wall_seconds_run": 0.3031,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -171,8 +171,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 283.72,
-        "wall_seconds_run": 0.2931,
+        "elapsed_ms_agent": 323.91,
+        "wall_seconds_run": 0.3343,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -197,8 +197,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 302.55,
-        "wall_seconds_run": 0.327,
+        "elapsed_ms_agent": 265.62,
+        "wall_seconds_run": 0.2882,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -228,8 +228,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 600.36,
-        "wall_seconds_run": 0.6142,
+        "elapsed_ms_agent": 374.7,
+        "wall_seconds_run": 0.3808,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 2000,
@@ -259,8 +259,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 272.28,
-        "wall_seconds_run": 0.2822,
+        "elapsed_ms_agent": 283.06,
+        "wall_seconds_run": 0.2915,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 2000,
@@ -290,8 +290,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 328.59,
-        "wall_seconds_run": 0.3367,
+        "elapsed_ms_agent": 298.81,
+        "wall_seconds_run": 0.3096,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -316,8 +316,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 255.88,
-        "wall_seconds_run": 0.268,
+        "elapsed_ms_agent": 251.73,
+        "wall_seconds_run": 0.26,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -347,8 +347,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 337.7,
-        "wall_seconds_run": 0.3508,
+        "elapsed_ms_agent": 333.18,
+        "wall_seconds_run": 0.3424,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -373,8 +373,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 252.27,
-        "wall_seconds_run": 0.2631,
+        "elapsed_ms_agent": 245.6,
+        "wall_seconds_run": 0.2545,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -404,8 +404,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 295.66,
-        "wall_seconds_run": 0.2992,
+        "elapsed_ms_agent": 304.3,
+        "wall_seconds_run": 0.3125,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -430,8 +430,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 256.18,
-        "wall_seconds_run": 0.2628,
+        "elapsed_ms_agent": 320.58,
+        "wall_seconds_run": 0.3307,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -461,8 +461,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 268.24,
-        "wall_seconds_run": 0.2766,
+        "elapsed_ms_agent": 882.17,
+        "wall_seconds_run": 0.894,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -487,8 +487,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 240.49,
-        "wall_seconds_run": 0.2519,
+        "elapsed_ms_agent": 278.56,
+        "wall_seconds_run": 0.2872,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -518,8 +518,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 279.44,
-        "wall_seconds_run": 0.2892,
+        "elapsed_ms_agent": 304.3,
+        "wall_seconds_run": 0.3116,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -544,8 +544,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 241.61,
-        "wall_seconds_run": 0.2506,
+        "elapsed_ms_agent": 254.55,
+        "wall_seconds_run": 0.267,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -575,8 +575,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 309.97,
-        "wall_seconds_run": 0.3277,
+        "elapsed_ms_agent": 318.88,
+        "wall_seconds_run": 0.328,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -606,8 +606,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 340.72,
-        "wall_seconds_run": 0.3476,
+        "elapsed_ms_agent": 437.48,
+        "wall_seconds_run": 0.4452,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -637,8 +637,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 302.64,
-        "wall_seconds_run": 0.3134,
+        "elapsed_ms_agent": 276.72,
+        "wall_seconds_run": 0.2835,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -663,8 +663,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 288.92,
-        "wall_seconds_run": 0.3074,
+        "elapsed_ms_agent": 232.98,
+        "wall_seconds_run": 0.2506,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -694,8 +694,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 325.24,
-        "wall_seconds_run": 0.3354,
+        "elapsed_ms_agent": 448.67,
+        "wall_seconds_run": 0.4531,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -720,8 +720,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 316.78,
-        "wall_seconds_run": 0.3268,
+        "elapsed_ms_agent": 253.66,
+        "wall_seconds_run": 0.2651,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -751,8 +751,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 348.64,
-        "wall_seconds_run": 0.3593,
+        "elapsed_ms_agent": 238.86,
+        "wall_seconds_run": 0.2473,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -782,8 +782,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 270.01,
-        "wall_seconds_run": 0.2783,
+        "elapsed_ms_agent": 314.24,
+        "wall_seconds_run": 0.3264,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 1000,
@@ -813,8 +813,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 308.72,
-        "wall_seconds_run": 0.3152,
+        "elapsed_ms_agent": 339.5,
+        "wall_seconds_run": 0.3496,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 2000,
@@ -844,8 +844,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 269.72,
-        "wall_seconds_run": 0.2798,
+        "elapsed_ms_agent": 351.57,
+        "wall_seconds_run": 0.3609,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 2000,
@@ -875,8 +875,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 322.9,
-        "wall_seconds_run": 0.3339,
+        "elapsed_ms_agent": 321.15,
+        "wall_seconds_run": 0.3302,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -901,8 +901,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 248.01,
-        "wall_seconds_run": 0.2542,
+        "elapsed_ms_agent": 325.62,
+        "wall_seconds_run": 0.337,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 3000,
@@ -932,8 +932,8 @@
           "context_search",
           "kb_solve"
         ],
-        "elapsed_ms_agent": 306.7,
-        "wall_seconds_run": 0.316,
+        "elapsed_ms_agent": 358.73,
+        "wall_seconds_run": 0.368,
         "citation": null,
         "meko_token_savings": {
           "total_tokens": 12000
@@ -942,13 +942,13 @@
       }
     ],
     "datapack_describe": {
-      "datapack_id": "85f71263-e8b0-48fd-b3c6-e2c3279b08b5",
-      "datapack_name": "OnceSolved DocsOnly 20261224071217",
+      "datapack_id": "b7285f54-9bd8-4979-98e4-8eb6dd8ed631",
+      "datapack_name": "OnceSolved DocsOnly 20261225194920",
       "description": "",
       "grant": "owner",
       "user_id": "9fb588b4-fb8e-4933-8036-deb25147f83a",
-      "created_at": "2026-12-24T07:12:17.904091116Z",
-      "updated_at": "2026-12-24T07:12:17.904091116Z",
+      "created_at": "2026-12-25T19:49:20.132554483Z",
+      "updated_at": "2026-12-25T19:49:20.132554483Z",
       "memory_count": 0,
       "learnings_count": 0,
       "collective_memory_count": 0,
@@ -985,19 +985,19 @@
       "conversation_count": 31,
       "daily_activity": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "hybrid": 30,
           "kb": 0,
           "memory": 0
         }
       ],
-      "datapack_id": "85f71263-e8b0-48fd-b3c6-e2c3279b08b5",
+      "datapack_id": "b7285f54-9bd8-4979-98e4-8eb6dd8ed631",
       "extraction_rate": 0,
       "human_count": 1,
       "kb_bytes": 4860,
       "kb_chunk_count": 12,
       "kb_file_count": 12,
-      "last_accessed_at": "2026-12-24T07:12:39.51794795Z",
+      "last_accessed_at": "2026-12-25T19:49:45.409011678Z",
       "memory_bytes": 0,
       "memory_chunk_count": 0,
       "memory_extraction_count": 0,
@@ -1014,80 +1014,80 @@
     "datapack_deleted_after_run": true
   },
   "with_memory": {
-    "datapack_name": "OnceSolved WithMemory 20261224071217",
-    "datapack_id": "a8d299ad-f718-48fd-95ae-723ea1ba1054",
+    "datapack_name": "OnceSolved WithMemory 20261225194920",
+    "datapack_id": "fa7c23bd-7cd1-47f4-93ef-6d33ca43a6ba",
     "use_memory": true,
     "learning_log": [
       {
         "ticket_id": "T01-LEARN",
         "root_cause": "RC01",
-        "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+        "memory_id": "0b3e2a39-fc54-450d-aa5b-787bca7a21b3",
         "status": "promoted"
       },
       {
         "ticket_id": "T02-LEARN",
         "root_cause": "RC02",
-        "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+        "memory_id": "4eb9711d-5d8e-455d-88fd-2e871d528c96",
         "status": "promoted"
       },
       {
         "ticket_id": "T03-LEARN",
         "root_cause": "RC03",
-        "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+        "memory_id": "758a5d3b-cba8-4cce-9d29-898a84d6b91f",
         "status": "promoted"
       },
       {
         "ticket_id": "T04-LEARN",
         "root_cause": "RC04",
-        "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+        "memory_id": "48f8e7c0-2b55-402b-acb3-68100bfb057d",
         "status": "promoted"
       },
       {
         "ticket_id": "T05-LEARN",
         "root_cause": "RC05",
-        "memory_id": "55e833f6-4334-449f-bb65-5103ebaf89c5",
+        "memory_id": "240bd037-ad03-4470-88f7-5ae2c5d743b3",
         "status": "promoted"
       },
       {
         "ticket_id": "T06-LEARN",
         "root_cause": "RC06",
-        "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+        "memory_id": "551fd2de-6e35-44bd-96d9-b4900eb63f77",
         "status": "promoted"
       },
       {
         "ticket_id": "T07-LEARN",
         "root_cause": "RC07",
-        "memory_id": "45981689-ff00-4760-b7a0-3f575db64910",
+        "memory_id": "e164bda0-04d2-42c5-8e60-09608bdc4b80",
         "status": "promoted"
       },
       {
         "ticket_id": "T08-LEARN",
         "root_cause": "RC08",
-        "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+        "memory_id": "d77f8864-8231-4a8c-a244-6d09e92221bf",
         "status": "promoted"
       },
       {
         "ticket_id": "T09-LEARN",
         "root_cause": "RC09",
-        "memory_id": "96d97809-bb17-408c-9634-32eda93fd5f6",
+        "memory_id": "92bf0bc4-70ea-4573-b5a4-4eecfcbcb2d2",
         "status": "promoted"
       },
       {
         "ticket_id": "T10-LEARN",
         "root_cause": "RC10",
-        "memory_id": "c257c368-738d-4b29-8574-77ad6aaffe08",
+        "memory_id": "5f45e557-f414-44a9-965d-5bbbb0a0db32",
         "status": "promoted"
       },
       {
         "ticket_id": "T11-LEARN",
         "root_cause": "RC11",
-        "memory_id": "cdf2b5e5-8c99-4292-9ab5-60c79eae2601",
+        "memory_id": "f5961037-01df-4045-8501-c816191af77e",
         "status": "promoted"
       },
       {
         "ticket_id": "T12-LEARN",
         "root_cause": "RC12",
-        "memory_id": "166b3d23-6daa-4b5f-a607-a9b3a73a844f",
+        "memory_id": "703c555e-84dc-4bb4-90a6-1ec794e82ab8",
         "status": "promoted"
       }
     ],
@@ -1099,7 +1099,7 @@
         "accuracy": 1.0,
         "avg_prompt_tokens_estimate": 108.1,
         "avg_step_count": 4,
-        "avg_elapsed_ms_agent": 449.7,
+        "avg_elapsed_ms_agent": 509.3,
         "wrong_rc_reused": 0,
         "escalations": 0,
         "reuse_memory": 30
@@ -1111,7 +1111,7 @@
         "accuracy": 1.0,
         "avg_prompt_tokens_estimate": 106,
         "avg_step_count": 4,
-        "avg_elapsed_ms_agent": 443.5,
+        "avg_elapsed_ms_agent": 505.2,
         "wrong_rc_reused": 0,
         "escalations": 0,
         "reuse_memory": 12
@@ -1123,7 +1123,7 @@
         "accuracy": 1.0,
         "avg_prompt_tokens_estimate": 105.3,
         "avg_step_count": 4,
-        "avg_elapsed_ms_agent": 451.5,
+        "avg_elapsed_ms_agent": 484.1,
         "wrong_rc_reused": 0,
         "escalations": 0,
         "reuse_memory": 12
@@ -1135,7 +1135,7 @@
         "accuracy": 1.0,
         "avg_prompt_tokens_estimate": 118,
         "avg_step_count": 4,
-        "avg_elapsed_ms_agent": 458.6,
+        "avg_elapsed_ms_agent": 568.1,
         "wrong_rc_reused": 0,
         "escalations": 0,
         "reuse_memory": 6
@@ -1164,10 +1164,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 418.4,
-        "wall_seconds_run": 0.4284,
+        "elapsed_ms_agent": 613.13,
+        "wall_seconds_run": 0.6195,
         "citation": {
-          "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+          "memory_id": "0b3e2a39-fc54-450d-aa5b-787bca7a21b3",
           "root_cause": "RC01",
           "learned_from_language": "English"
         },
@@ -1203,10 +1203,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 440.9,
-        "wall_seconds_run": 0.4476,
+        "elapsed_ms_agent": 482.23,
+        "wall_seconds_run": 0.487,
         "citation": {
-          "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+          "memory_id": "0b3e2a39-fc54-450d-aa5b-787bca7a21b3",
           "root_cause": "RC01",
           "learned_from_language": "English"
         },
@@ -1246,10 +1246,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 446.36,
-        "wall_seconds_run": 0.4566,
+        "elapsed_ms_agent": 615.21,
+        "wall_seconds_run": 0.6338,
         "citation": {
-          "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+          "memory_id": "4eb9711d-5d8e-455d-88fd-2e871d528c96",
           "root_cause": "RC02",
           "learned_from_language": "English"
         },
@@ -1285,10 +1285,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 423.25,
-        "wall_seconds_run": 0.4346,
+        "elapsed_ms_agent": 428.1,
+        "wall_seconds_run": 0.4349,
         "citation": {
-          "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+          "memory_id": "4eb9711d-5d8e-455d-88fd-2e871d528c96",
           "root_cause": "RC02",
           "learned_from_language": "English"
         },
@@ -1328,10 +1328,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 438.2,
-        "wall_seconds_run": 0.4495,
+        "elapsed_ms_agent": 467.49,
+        "wall_seconds_run": 0.4774,
         "citation": {
-          "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+          "memory_id": "758a5d3b-cba8-4cce-9d29-898a84d6b91f",
           "root_cause": "RC03",
           "learned_from_language": "English"
         },
@@ -1367,10 +1367,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 428.28,
-        "wall_seconds_run": 0.4338,
+        "elapsed_ms_agent": 456.46,
+        "wall_seconds_run": 0.4626,
         "citation": {
-          "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+          "memory_id": "758a5d3b-cba8-4cce-9d29-898a84d6b91f",
           "root_cause": "RC03",
           "learned_from_language": "English"
         },
@@ -1410,10 +1410,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 447.7,
-        "wall_seconds_run": 0.4535,
+        "elapsed_ms_agent": 506.54,
+        "wall_seconds_run": 0.515,
         "citation": {
-          "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+          "memory_id": "48f8e7c0-2b55-402b-acb3-68100bfb057d",
           "root_cause": "RC04",
           "learned_from_language": "English"
         },
@@ -1453,10 +1453,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 430.63,
-        "wall_seconds_run": 0.4389,
+        "elapsed_ms_agent": 507.36,
+        "wall_seconds_run": 0.5121,
         "citation": {
-          "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+          "memory_id": "48f8e7c0-2b55-402b-acb3-68100bfb057d",
           "root_cause": "RC04",
           "learned_from_language": "English"
         },
@@ -1496,10 +1496,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 424.56,
-        "wall_seconds_run": 0.4379,
+        "elapsed_ms_agent": 435.14,
+        "wall_seconds_run": 0.4444,
         "citation": {
-          "memory_id": "55e833f6-4334-449f-bb65-5103ebaf89c5",
+          "memory_id": "240bd037-ad03-4470-88f7-5ae2c5d743b3",
           "root_cause": "RC05",
           "learned_from_language": "English"
         },
@@ -1535,10 +1535,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 468.97,
-        "wall_seconds_run": 0.4783,
+        "elapsed_ms_agent": 429.13,
+        "wall_seconds_run": 0.4364,
         "citation": {
-          "memory_id": "55e833f6-4334-449f-bb65-5103ebaf89c5",
+          "memory_id": "240bd037-ad03-4470-88f7-5ae2c5d743b3",
           "root_cause": "RC05",
           "learned_from_language": "English"
         },
@@ -1578,10 +1578,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 384.45,
-        "wall_seconds_run": 0.3967,
+        "elapsed_ms_agent": 403.0,
+        "wall_seconds_run": 0.4083,
         "citation": {
-          "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+          "memory_id": "551fd2de-6e35-44bd-96d9-b4900eb63f77",
           "root_cause": "RC06",
           "learned_from_language": "English"
         },
@@ -1617,10 +1617,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 390.44,
-        "wall_seconds_run": 0.3996,
+        "elapsed_ms_agent": 407.2,
+        "wall_seconds_run": 0.4183,
         "citation": {
-          "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+          "memory_id": "551fd2de-6e35-44bd-96d9-b4900eb63f77",
           "root_cause": "RC06",
           "learned_from_language": "English"
         },
@@ -1660,10 +1660,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 380.3,
-        "wall_seconds_run": 0.389,
+        "elapsed_ms_agent": 421.3,
+        "wall_seconds_run": 0.4299,
         "citation": {
-          "memory_id": "45981689-ff00-4760-b7a0-3f575db64910",
+          "memory_id": "e164bda0-04d2-42c5-8e60-09608bdc4b80",
           "root_cause": "RC07",
           "learned_from_language": "English"
         },
@@ -1673,7 +1673,11 @@
             "tokens_sent": 2000,
             "tokens_saved": 0
           },
-          "tokens_saved": 22000
+          "conversation": {
+            "tokens_sent": 1000,
+            "tokens_saved": 1000
+          },
+          "tokens_saved": 21000
         },
         "answer_excerpt": "Reused approved fix RC07 (Item damaged on arrival), learned from an English ticket and approved by a human reviewer. Steps: 1) Ask the customer for a photo of the damaged item and packaging. 2) Create a replacement shipment immediately for a damaged item. 3) Send a prepaid return label for the damag"
       },
@@ -1699,10 +1703,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 440.24,
-        "wall_seconds_run": 0.4528,
+        "elapsed_ms_agent": 406.46,
+        "wall_seconds_run": 0.4147,
         "citation": {
-          "memory_id": "45981689-ff00-4760-b7a0-3f575db64910",
+          "memory_id": "e164bda0-04d2-42c5-8e60-09608bdc4b80",
           "root_cause": "RC07",
           "learned_from_language": "English"
         },
@@ -1742,10 +1746,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 484.71,
-        "wall_seconds_run": 0.4984,
+        "elapsed_ms_agent": 452.37,
+        "wall_seconds_run": 0.4606,
         "citation": {
-          "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+          "memory_id": "d77f8864-8231-4a8c-a244-6d09e92221bf",
           "root_cause": "RC08",
           "learned_from_language": "English"
         },
@@ -1781,10 +1785,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 507.84,
-        "wall_seconds_run": 0.5176,
+        "elapsed_ms_agent": 846.98,
+        "wall_seconds_run": 0.8563,
         "citation": {
-          "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+          "memory_id": "d77f8864-8231-4a8c-a244-6d09e92221bf",
           "root_cause": "RC08",
           "learned_from_language": "English"
         },
@@ -1824,10 +1828,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 551.29,
-        "wall_seconds_run": 0.5637,
+        "elapsed_ms_agent": 651.53,
+        "wall_seconds_run": 0.6652,
         "citation": {
-          "memory_id": "96d97809-bb17-408c-9634-32eda93fd5f6",
+          "memory_id": "92bf0bc4-70ea-4573-b5a4-4eecfcbcb2d2",
           "root_cause": "RC09",
           "learned_from_language": "English"
         },
@@ -1863,10 +1867,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 494.78,
-        "wall_seconds_run": 0.5043,
+        "elapsed_ms_agent": 534.24,
+        "wall_seconds_run": 0.5437,
         "citation": {
-          "memory_id": "96d97809-bb17-408c-9634-32eda93fd5f6",
+          "memory_id": "92bf0bc4-70ea-4573-b5a4-4eecfcbcb2d2",
           "root_cause": "RC09",
           "learned_from_language": "English"
         },
@@ -1906,10 +1910,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 443.92,
-        "wall_seconds_run": 0.4532,
+        "elapsed_ms_agent": 505.56,
+        "wall_seconds_run": 0.5174,
         "citation": {
-          "memory_id": "c257c368-738d-4b29-8574-77ad6aaffe08",
+          "memory_id": "5f45e557-f414-44a9-965d-5bbbb0a0db32",
           "root_cause": "RC10",
           "learned_from_language": "English"
         },
@@ -1945,10 +1949,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 453.14,
-        "wall_seconds_run": 0.4621,
+        "elapsed_ms_agent": 408.19,
+        "wall_seconds_run": 0.4223,
         "citation": {
-          "memory_id": "c257c368-738d-4b29-8574-77ad6aaffe08",
+          "memory_id": "5f45e557-f414-44a9-965d-5bbbb0a0db32",
           "root_cause": "RC10",
           "learned_from_language": "English"
         },
@@ -1988,10 +1992,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 423.03,
-        "wall_seconds_run": 0.432,
+        "elapsed_ms_agent": 425.62,
+        "wall_seconds_run": 0.4331,
         "citation": {
-          "memory_id": "cdf2b5e5-8c99-4292-9ab5-60c79eae2601",
+          "memory_id": "f5961037-01df-4045-8501-c816191af77e",
           "root_cause": "RC11",
           "learned_from_language": "English"
         },
@@ -2027,10 +2031,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 458.63,
-        "wall_seconds_run": 0.471,
+        "elapsed_ms_agent": 410.21,
+        "wall_seconds_run": 0.4183,
         "citation": {
-          "memory_id": "cdf2b5e5-8c99-4292-9ab5-60c79eae2601",
+          "memory_id": "f5961037-01df-4045-8501-c816191af77e",
           "root_cause": "RC11",
           "learned_from_language": "English"
         },
@@ -2070,10 +2074,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 478.97,
-        "wall_seconds_run": 0.4916,
+        "elapsed_ms_agent": 565.92,
+        "wall_seconds_run": 0.5773,
         "citation": {
-          "memory_id": "166b3d23-6daa-4b5f-a607-a9b3a73a844f",
+          "memory_id": "703c555e-84dc-4bb4-90a6-1ec794e82ab8",
           "root_cause": "RC12",
           "learned_from_language": "English"
         },
@@ -2109,10 +2113,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 481.0,
-        "wall_seconds_run": 0.4897,
+        "elapsed_ms_agent": 492.39,
+        "wall_seconds_run": 0.4996,
         "citation": {
-          "memory_id": "166b3d23-6daa-4b5f-a607-a9b3a73a844f",
+          "memory_id": "703c555e-84dc-4bb4-90a6-1ec794e82ab8",
           "root_cause": "RC12",
           "learned_from_language": "English"
         },
@@ -2152,10 +2156,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 455.58,
-        "wall_seconds_run": 0.4642,
+        "elapsed_ms_agent": 473.47,
+        "wall_seconds_run": 0.5052,
         "citation": {
-          "memory_id": "58008f94-cea7-4adc-a93e-f4561153f2b6",
+          "memory_id": "d77f8864-8231-4a8c-a244-6d09e92221bf",
           "root_cause": "RC08",
           "learned_from_language": "English"
         },
@@ -2195,10 +2199,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 441.63,
-        "wall_seconds_run": 0.4474,
+        "elapsed_ms_agent": 820.48,
+        "wall_seconds_run": 0.8318,
         "citation": {
-          "memory_id": "eb1fb745-85fa-4fa5-a4a1-01ab43f97def",
+          "memory_id": "758a5d3b-cba8-4cce-9d29-898a84d6b91f",
           "root_cause": "RC03",
           "learned_from_language": "English"
         },
@@ -2238,10 +2242,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 490.2,
-        "wall_seconds_run": 0.4949,
+        "elapsed_ms_agent": 529.83,
+        "wall_seconds_run": 0.5421,
         "citation": {
-          "memory_id": "15160204-0ecc-490b-820c-c39ff8eddc61",
+          "memory_id": "4eb9711d-5d8e-455d-88fd-2e871d528c96",
           "root_cause": "RC02",
           "learned_from_language": "English"
         },
@@ -2281,10 +2285,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 429.58,
-        "wall_seconds_run": 0.4372,
+        "elapsed_ms_agent": 581.95,
+        "wall_seconds_run": 0.5862,
         "citation": {
-          "memory_id": "a730cd52-512c-4c4a-8657-54410c35495e",
+          "memory_id": "551fd2de-6e35-44bd-96d9-b4900eb63f77",
           "root_cause": "RC06",
           "learned_from_language": "English"
         },
@@ -2324,10 +2328,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 493.18,
-        "wall_seconds_run": 0.5003,
+        "elapsed_ms_agent": 540.96,
+        "wall_seconds_run": 0.5505,
         "citation": {
-          "memory_id": "6df786a7-1901-4a0a-a174-5f1024e81b63",
+          "memory_id": "48f8e7c0-2b55-402b-acb3-68100bfb057d",
           "root_cause": "RC04",
           "learned_from_language": "English"
         },
@@ -2367,10 +2371,10 @@
           "reuse_promoted_memory",
           "qa_exact_signature_check"
         ],
-        "elapsed_ms_agent": 441.26,
-        "wall_seconds_run": 0.4498,
+        "elapsed_ms_agent": 461.7,
+        "wall_seconds_run": 0.4665,
         "citation": {
-          "memory_id": "997d3f7e-e946-40e7-83e6-8d8be5141e51",
+          "memory_id": "0b3e2a39-fc54-450d-aa5b-787bca7a21b3",
           "root_cause": "RC01",
           "learned_from_language": "English"
         },
@@ -2390,13 +2394,13 @@
       }
     ],
     "datapack_describe": {
-      "datapack_id": "a8d299ad-f718-48fd-95ae-723ea1ba1054",
-      "datapack_name": "OnceSolved WithMemory 20261224071217",
+      "datapack_id": "fa7c23bd-7cd1-47f4-93ef-6d33ca43a6ba",
+      "datapack_name": "OnceSolved WithMemory 20261225194920",
       "description": "",
       "grant": "owner",
       "user_id": "9fb588b4-fb8e-4933-8036-deb25147f83a",
-      "created_at": "2026-12-24T07:12:39.553082837Z",
-      "updated_at": "2026-12-24T07:12:39.553082837Z",
+      "created_at": "2026-12-25T19:49:45.459387091Z",
+      "updated_at": "2026-12-25T19:49:45.459387091Z",
       "memory_count": 0,
       "learnings_count": 0,
       "collective_memory_count": 12,
@@ -2433,30 +2437,30 @@
       "conversation_count": 31,
       "daily_activity": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "hybrid": 30,
           "kb": 0,
           "memory": 0
         }
       ],
-      "datapack_id": "a8d299ad-f718-48fd-95ae-723ea1ba1054",
+      "datapack_id": "fa7c23bd-7cd1-47f4-93ef-6d33ca43a6ba",
       "extraction_rate": 0,
       "human_count": 1,
       "kb_bytes": 4860,
       "kb_chunk_count": 24,
       "kb_file_count": 12,
-      "last_accessed_at": "2026-12-24T07:13:06.140287339Z",
+      "last_accessed_at": "2026-12-25T19:50:14.055315926Z",
       "memory_bytes": 0,
       "memory_chunk_count": 0,
       "memory_extraction_count": 0,
-      "savings_pct": 90.27777777777777,
+      "savings_pct": 90.13888888888889,
       "savings_requests": 30,
-      "score_high_total": 14,
-      "score_low_total": 15,
-      "score_mid_total": 59,
+      "score_high_total": 13,
+      "score_low_total": 17,
+      "score_mid_total": 60,
       "tokens_if_raw_total": 720000,
-      "tokens_saved_total": 650000,
-      "tokens_sent_total": 70000,
+      "tokens_saved_total": 649000,
+      "tokens_sent_total": 71000,
       "total_requests": 30
     },
     "datapack_deleted_after_run": true
@@ -2478,9 +2482,9 @@
       "difference": 1
     },
     "avg_elapsed_ms_agent_all": {
-      "docs_only": 298.8,
-      "with_memory": 449.7,
-      "difference": 150.9
+      "docs_only": 412.5,
+      "with_memory": 509.3,
+      "difference": 96.8
     },
     "accuracy_repeat_es": {
       "docs_only": 0.0,

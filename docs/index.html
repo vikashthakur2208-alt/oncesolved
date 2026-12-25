@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OnceSolved — Never Solve It Twice</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>OnceSolved <span class="tag">— Never Solve It Twice</span><span class="badge">live judge demo · runs in your browser</span></h1>
+  <p class="sub">If one agent fixed it yesterday, every agent knows it today. A cold ticket is searched against
+  human-approved memory <em>before</em> solving. No exact fix → a <strong>private hypothesis</strong> is drafted and escalated.
+  A human promotes it → the next same-problem ticket reuses it. Lookalike tickets that mention a different problem never reuse the wrong fix.</p>
+</header>
+<main>
+  <section>
+    <div class="panel">
+      <h2>1 · Run a ticket</h2>
+      <p class="hint">Presets are real rows from this repo's dataset (<code>data/tickets.json</code>). Or type your own ticket in English or Spanish.</p>
+      <div id="presets"></div>
+      <textarea id="ticketText" aria-label="Ticket text"></textarea>
+      <p><button id="runBtn" class="primary">Run ticket</button>
+         <button id="resetBtn">Reset demo data</button></p>
+      <div id="runOut" class="empty">No run yet. Try the Spanish cold ticket first: “me cobraron pero sin pedido”.</div>
+    </div>
+    <div class="panel">
+      <h2>Lookalike safety check</h2>
+      <p class="hint">Runs the guard over all 6 lookalike tickets in the dataset against the confirmed memory you have promoted so far, and counts wrong-fix reuse live in your browser.</p>
+      <button id="guardBtn">Run lookalike guard check</button>
+      <div id="guardOut" class="empty" style="margin-top:10px"></div>
+    </div>
+    <div class="panel">
+      <h2>Last trace (SHA-256 audit)</h2>
+      <p class="hint">Every run stores a trace hashed with SHA-256. Verify recomputes the hash from the stored trace JSON.</p>
+      <div id="verifyOut" class="empty">—</div>
+      <pre class="trace" id="traceOut">{}</pre>
+    </div>
+  </section>
+  <section>
+    <div class="panel">
+      <h2>2 · Private hypotheses</h2>
+      <p class="hint">Datapack <code>oncesolved-private-hypotheses</code>. Drafted by agents, <strong>never searchable as a fix</strong>. Only a human click promotes.</p>
+      <div id="candidates"><p class="empty">None yet — run a cold ticket.</p></div>
+    </div>
+    <div class="panel">
+      <h2>3 · Confirmed memory</h2>
+      <p class="hint">Datapack <code>oncesolved-confirmed-memory</code>. Human-promoted only. This is the sole store the search-before-solving step may reuse, and only on an exact root-cause signature match.</p>
+      <div id="memories"><p class="empty">None promoted yet.</p></div>
+    </div>
+    <div class="panel">
+      <h2>How this page is honest</h2>
+      <p class="hint" style="margin:0">This static page keeps the two governed stores as separate lists in your browser (persisted in
+      localStorage, so a reload/resume restores them and re-running the same ticket in the same state returns the stored trace — nothing duplicates).
+      Steps, milliseconds and the SHA-256 are measured here; token counts are a labelled chars÷4 estimate of the prompt actually built.
+      The server version in <code>web/</code> enforces the same split with Cloudflare D1 + Meko MCP + Gemini when its secrets are set — see <code>LIVE_DEPLOY.md</code> in the repo.
+      The controlled 30-ticket benchmark (0/30 documents-only vs 30/30 with memory, 0 wrong reuses) is a separate, real Meko run saved in <code>results/benchmark.json</code>, including its circularity disclosure.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  OnceSolved · ContextCon Challenge 2 · original independent build. Dataset is synthetic (fictional store, 42 tickets, 12 root causes).
+  Triage is deterministic EN/ES phrase matching — the signature-and-guard idea, not a multilingual embedding model.
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
