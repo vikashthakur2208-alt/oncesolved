@@ -9,3 +9,6 @@ presentation/slides/
 node_modules/
 .wrangler/
 .dev.vars
+
+video/
+video-assets/
